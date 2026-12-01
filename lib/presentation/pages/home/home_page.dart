@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../../core/theme/colors.dart';
+import '../../../data/repositories/catalogo_repository.dart';
 import '../perfil/perfil_page.dart';
 import '../tabs/inicio_page.dart';
 import '../tabs/obras_page.dart';
@@ -7,7 +8,9 @@ import '../tabs/estatisticas_page.dart';
 import '../tabs/questoes_page.dart';
 
 class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+  const HomePage({super.key, required this.catalogo});
+
+  final CatalogoRepository catalogo;
 
   @override
   State<HomePage> createState() => _HomePageState();
@@ -15,13 +18,6 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   int _currentIndex = 0;
-
-  final List<Widget> _telas = const [
-    InicioPage(),
-    ObrasPage(),
-    EstatisticasPage(),
-    QuestoesPage(),
-  ];
 
   void _abrirPerfil() {
     Navigator.of(context)
@@ -34,6 +30,12 @@ class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
     final primeiroNome = PerfilPage.nome.trim().split(' ').first;
+    final telas = [
+      const InicioPage(),
+      ObrasPage(catalogo: widget.catalogo),
+      const EstatisticasPage(),
+      const QuestoesPage(),
+    ];
 
     return Scaffold(
       backgroundColor: AppColors.colorScaffold,
@@ -77,7 +79,7 @@ class _HomePageState extends State<HomePage> {
         ],
       ),
       drawer: _buildMenuDrawer(context),
-      body: _telas[_currentIndex],
+      body: telas[_currentIndex],
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: AppColors.primary,
         currentIndex: _currentIndex,
