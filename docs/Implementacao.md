@@ -2,19 +2,18 @@
 
 O plano da Fase 4 define quatro áreas principais: Início com linha do tempo, Obras, Estatísticas e Questões. O perfil e o menu lateral completam a navegação. A sequência abaixo mantém essas telas e conecta cada uma a dados verificáveis.
 
-## Ponto de retomada
+## Execução e estado atual
 
-- A aba Obras já tem busca por título ou autor, filtros por movimento e fichas. Ela usa `CatalogoRepository` e os modelos em `lib/domain/models/`. O repositório consulta a coleção `obras` quando o Firebase está configurado. A cópia local tem 24 obras e funciona sem Firebase.
-- O build web, a análise estática e o teste de busca e abertura de ficha passaram após a integração. Uma consulta direta à coleção no Firestore retornou `teste_firestore_01`, a obra **O Cortiço (Teste Nuvem)**. Sua exibição pela interface do Chrome ainda precisa ser confirmada.
-- A configuração local **Literatura+ (Firebase Web)** pode ser usada com F5 no VS Code. Em outro clone, recrie a configuração local com os valores do app Web conforme a seção Catálogo remoto.
-- Início, Questões, Estatísticas e Perfil ainda exibem dados demonstrativos. O app ainda não tem autenticação funcional nem persistência de progresso. O build Android segue pendente porque o SDK Android não foi localizado nesta máquina.
+Para adicionar questões, acrescente objetos ao array de `assets/data/questoes.json` com os campos `id`, `movimentoId`, `movimento`, `enunciado`, `alternativas`, `corretaIndex` e `explicacao`. Use um `id` único e permanente, copie o ID e o nome do movimento de `assets/data/movimentos.json` e informe as alternativas como uma lista de textos. O índice da resposta começa em zero (a primeira alternativa tem índice `0`). O simulado usa automaticamente todos os itens do movimento, sem ajustes no Dart.
 
-## Próxima sessão
+Durante a atualização do app web, uma cópia em cache do banco anterior também pode ser lida. O repositório aceita o antigo campo `correta` e recompõe os IDs pela posição original da questão dentro do movimento.
 
-1. No Chrome, abra Obras e busque **Teste Nuvem**. Abra a ficha para confirmar a leitura remota. Execute também sem os parâmetros Firebase e confirme que o catálogo local abre.
-2. Implemente a linha do tempo em um recorte pequeno. Defina os movimentos e a ordem cronológica, relacione cada um às obras por `movimentoId` e abra uma ficha de movimento a partir do Início. Valide o conteúdo e as classificações com o professor orientador.
-3. Ligue a ficha do movimento à aba Obras com o filtro já selecionado. Verifique um movimento com obras e outro sem obras cadastradas. Rode a análise e teste o fluxo de navegação.
-4. Depois, implemente o quiz por movimento e registre tentativas reais. Use esse histórico como base para substituir os números do protótipo. Defina o modo convidado e a autenticação antes de sincronizar o progresso entre dispositivos.
+Execute `flutter run -d chrome` na raiz. O app carrega o acervo, a linha do tempo e os simulados dos arquivos em `assets/data/`. O ponto de entrada usa o catálogo local e as obras têm um ícone local como capa. Para empacotar também o renderizador web localmente, use `flutter build web --no-web-resources-cdn`.
+
+- **Obras** oferece busca, filtros por movimento e fichas para as 24 obras.
+- **Início** reúne 14 movimentos em ordem cronológica. Cada ficha apresenta contexto, características, autores e obras relacionadas. O botão da ficha abre o acervo com o movimento selecionado.
+- **Questões** oferece 81 questões autorais, incluindo cinco novas por movimento. O total de cada simulado vem do banco, e cada resposta tem uma explicação. O último resultado por movimento continua disponível ao reabrir o app.
+- A revisão pedagógica das classificações e questões com o professor orientador segue pendente.
 
 ## Roteiro
 
@@ -26,22 +25,37 @@ O plano da Fase 4 define quatro áreas principais: Início com linha do tempo, O
 | 4. Progresso e perfil | Histórico persistente, obras salvas, acertos, conclusão de módulos e conquistas calculadas com regras explícitas. | Reabrir o app e encontrar os dados salvos. Exibir estado inicial com zero atividade. |
 | 5. Mídia e serviços online | Miniaulas, imagens de autores, autenticação e ranking, conforme materiais e infraestrutura disponíveis. | Validar fontes e permissões de uso. Validar conta e ranking com dados de usuários reais em um ambiente de teste. |
 
-A ficha inicial exibe título, autoria, período, movimento e resumo do catálogo fornecido. Análise de personagens, foco narrativo e tópicos de prova entram com a revisão pedagógica do acervo. Os números demonstrativos das outras abas ainda pertencem ao protótipo.
+A ficha inicial exibe título, autoria, período, movimento e resumo do catálogo fornecido. Análise de personagens, foco narrativo e tópicos de prova entram com a revisão pedagógica do acervo.
 
-## Catálogo remoto
+## Progresso local
 
-O app usa o catálogo local quando executado sem configuração Firebase. Para testar o Firestore no Chrome, registre um app Web no projeto Firebase, crie o banco e publique os documentos na coleção `obras`. Cada documento deve conter `titulo`, `autor`, `seculo`, `movimento` e `resumo` como texto. Use o ID estável da obra como ID do documento e inclua `movimentoId` quando disponível. As regras do ambiente de teste devem permitir a leitura das obras publicadas pelo app e reservar escritas para a administração do catálogo.
+O progresso começa zerado. O app usa SharedPreferences para guardar os dados neste navegador ou dispositivo. O Perfil permite editar nome, bio e foto localmente, sem exigir conta.
 
-Na raiz do projeto, substitua os valores pelos dados da configuração do app Web correspondente.
+- O Perfil também guarda o objetivo de estudo e a meta de 5, 10 ou 20 questões por dia. A meta em Estatísticas usa o dia local e conta cada resposta salva, incluindo retentativas e sessões interrompidas.
+- Os quatro cards de revisão rápida ficam na ficha de cada movimento. **Marcar movimento como revisado** registra a conclusão do módulo uma única vez e preserva as conclusões já salvas. Os títulos indicados nos cards são referências de estudo.
+- O build web em HTTPS ou localhost prepara o cache offline no primeiro acesso. Depois que o service worker assume a página, o estudante pode reabrir o app sem rede. O renderizador, as fontes e o conteúdo são servidos localmente.
 
-```powershell
-flutter run -d chrome `
-  --dart-define=FIREBASE_API_KEY=CHAVE_DO_APP_WEB `
-  --dart-define=FIREBASE_APP_ID=ID_DO_APP_WEB `
-  --dart-define=FIREBASE_PROJECT_ID=ID_DO_PROJETO `
-  --dart-define=FIREBASE_MESSAGING_SENDER_ID=ID_DO_REMETENTE
-```
+- O histórico registra a abertura de fichas de movimentos e obras, o término de simulados e a conclusão de módulos.
+- O botão de marcador na ficha da obra alterna seu estado. A opção **Obras Salvas** no menu abre o acervo filtrado.
+- Cada tentativa concluída soma seus acertos e questões respondidas ao movimento. A aba Questões mostra o último resultado de cada movimento.
+- O módulo é concluído pelo botão da ficha do movimento. Cada módulo conta uma única vez para o progresso geral.
+- Na Linha do tempo, o percentual individual divide a soma de um módulo marcado como lido, obras com ficha aberta e questões acertadas pelo total desses itens disponíveis no movimento. Cada obra e questão conta uma vez. Para tentativas antigas, que guardavam apenas totais, vale o maior número de acertos entre as tentativas antigas e a contagem de questões identificadas nas novas, limitado ao tamanho atual do banco do movimento.
+- As conquistas são calculadas a partir do histórico salvo. **Primeiro estudo** é liberada pela primeira atividade, **Primeiro simulado** pelo primeiro simulado concluído e **Primeiro módulo** pela primeira conclusão marcada.
 
-Para outras plataformas, use os valores do app Firebase registrado para a plataforma correspondente. Para verificar a origem remota, abra uma obra publicada no Firestore que ainda não consta no JSON local.
+## Organização do conteúdo
 
-As áreas novas podem ser organizadas em `lib/features/<funcionalidade>/`, com interface e acesso a dados separados conforme a necessidade. O tema compartilhado fica em `lib/core/theme/`. Os dados de conteúdo ficam em `assets/data/`. Antes de integrar uma etapa, rodar `flutter analyze`, `flutter test` e verificar o fluxo na plataforma afetada.
+Os arquivos `movimentos.json`, `obras.json` e `questoes.json` usam IDs estáveis para vincular o conteúdo. As interfaces da linha do tempo e dos simulados ficam em `lib/features/`, os modelos em `lib/domain/models/` e a leitura dos dados em `lib/data/repositories/`.
+
+Antes de integrar uma etapa, rode `flutter analyze` e `flutter test`. Para verificar os fluxos no navegador, execute `flutter test --platform chrome`.
+
+Nesta máquina, o executor de testes web retornou 404 para o CanvasKit. Os fluxos de navegação e conclusão do simulado foram verificados no Chrome com o build web servido localmente.
+
+Na Etapa 4, o executor de testes web ficou parado no carregamento da suíte. No Chrome, com o build web servido localmente, foi possível confirmar o estado inicial zerado, concluir um módulo, salvar uma obra, concluir um simulado e recuperar o progresso após recarregar a página.
+
+Na revisão do tema e do banco de questões, os cinco testes locais passaram. O executor web voltou a parar no carregamento. O build com o renderizador local abriu Linha do tempo, Questões, Estatísticas, Obras e Perfil no Chrome headless.
+
+Na revisão da completude da Linha do tempo, `flutter analyze` e os cinco testes locais passaram. No Chrome headless, o build com renderizador local confirmou a ficha do movimento, o acervo filtrado e a recuperação da conclusão após recarregar. A suíte web parou no carregamento, e a abertura do simulado ficou sem confirmação no Chrome. O simulado completo passou na suíte local.
+
+Depois do ajuste de compatibilidade, o Chrome headless carregou a lista de simulados e abriu a primeira questão do Humanismo com os dois formatos do banco servidos localmente. Os seis testes locais passaram.
+
+No acabamento da Fase 4, `flutter analyze` passou sem apontamentos e os oito testes locais passaram. No Chrome headless, com viewport de 390 × 844, o build local reabriu com a rede desativada e permitiu navegar por Início, Obras, Questões, Estatísticas, Perfil e menu lateral. A revisão do Humanismo, a resposta a uma questão e a edição do perfil foram gravadas offline. O nome, o objetivo e a meta de 1 de 10 questões foram recuperados após recarregar. O navegador não registrou solicitações externas durante a verificação.

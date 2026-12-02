@@ -1,0 +1,319 @@
+[
+  {
+    "id": "humanismo",
+    "nome": "Humanismo",
+    "ordem": 1401,
+    "periodo": "Séculos XV e XVI",
+    "descricao": "Entre os séculos XV e XVI, Portugal consolidou sua dinastia de Avis e expandiu as navegações. A escrita ligada à corte passou a registrar disputas políticas e a vida coletiva. No teatro, a observação de costumes e ofícios conviveu com valores cristãos e formas alegóricas medievais.",
+    "caracteristicas": [
+      "O teatro de Gil Vicente usa personagens-tipo para representar grupos e comportamentos sociais.",
+      "A alegoria transforma ideias como culpa e salvação em figuras e ações dramáticas.",
+      "A crônica histórica organiza acontecimentos e incorpora cenas, conflitos e vozes coletivas."
+    ],
+    "autores": [
+      "Gil Vicente — teatro moral e satírico, como Auto da Barca do Inferno.",
+      "Fernão Lopes — crônicas sobre a dinastia de Avis e seus conflitos."
+    ],
+    "relevanciaProvas": "Em cenas vicentinas, relacione a fala, o ofício e os objetos da personagem à crítica social. Em crônicas, observe como o narrador apresenta grupos e legitima decisões políticas.",
+    "revisao": {
+      "contexto": "A corte de Avis e as navegações transformam a vida portuguesa.",
+      "estilo": "Sátira com personagens-tipo, alegoria moral e crônica histórica.",
+      "obras": "Auto da Barca do Inferno (Gil Vicente) · Crónica de D. João I (Fernão Lopes)"
+    }
+  },
+  {
+    "id": "quinhentismo",
+    "nome": "Quinhentismo",
+    "ordem": 1500,
+    "periodo": "Século XVI",
+    "descricao": "No século XVI, a ocupação portuguesa gerou documentos sobre o território e seus povos. A Coroa recebia relatos de reconhecimento e administração. Missionários, especialmente jesuítas, produziram textos para ensinar a fé cristã e atuar nas comunidades indígenas. Esses registros documentam o contato colonial a partir de perspectivas situadas.",
+    "caracteristicas": [
+      "Cartas e relatos descrevem paisagens, habitantes e recursos de interesse para a Coroa.",
+      "Autos, poemas e gramáticas servem ao trabalho missionário e à catequese.",
+      "O olhar europeu interpreta práticas indígenas com categorias religiosas e políticas próprias."
+    ],
+    "autores": [
+      "Pero Vaz de Caminha — carta à Coroa sobre a chegada portuguesa.",
+      "José de Anchieta — autos, poemas e gramática de língua indígena usados no contexto missionário."
+    ],
+    "relevanciaProvas": "Compare um relato colonial a uma voz indígena de outra época. Observe quem descreve o contato, para qual público escreve e que interesses orientam a seleção de detalhes.",
+    "revisao": {
+      "contexto": "A ocupação portuguesa gera relatos para a Coroa e textos de catequese.",
+      "estilo": "Cartas descritivas, autos religiosos e olhar europeu sobre os povos indígenas.",
+      "obras": "Carta de Pero Vaz de Caminha · Auto de São Lourenço (José de Anchieta)"
+    }
+  },
+  {
+    "id": "barroco",
+    "nome": "Barroco",
+    "ordem": 1601,
+    "periodo": "Séculos XVII e XVIII",
+    "descricao": "A cultura católica da Contrarreforma reforçou a pregação e a persuasão. Na América portuguesa, a economia escravista e as disputas entre autoridades civis e religiosas integraram o ambiente em que circularam sermões e sátiras. A escrita dramatizou conflitos entre desejos terrenos, culpa e salvação.",
+    "caracteristicas": [
+      "Antíteses e paradoxos dão forma à instabilidade e à tensão entre corpo e espírito.",
+      "O cultismo valoriza imagens e jogos de palavras; o conceptismo elabora raciocínios e argumentos.",
+      "Sermões mobilizam exemplos e analogias; a sátira critica personagens e práticas sociais."
+    ],
+    "autores": [
+      "Gregório de Matos — poemas satíricos, líricos e religiosos.",
+      "Padre Antônio Vieira — sermões que articulam interpretação bíblica e intervenção pública."
+    ],
+    "relevanciaProvas": "Explique o efeito de um contraste ou de uma metáfora no trecho. Nos sermões, identifique a tese, o exemplo empregado e a reação que o pregador busca provocar.",
+    "revisao": {
+      "contexto": "A Contrarreforma impulsiona a pregação na América portuguesa escravista.",
+      "estilo": "Contrastes entre pecado e salvação, metáforas e argumentação persuasiva.",
+      "obras": "Sermão de Santo Antônio aos Peixes (Antônio Vieira) · poemas satíricos de Gregório de Matos"
+    }
+  },
+  {
+    "id": "arcadismo",
+    "nome": "Arcadismo",
+    "ordem": 1768,
+    "periodo": "Século XVIII",
+    "descricao": "No século XVIII, o Iluminismo e o prestígio dos modelos clássicos chegaram às elites letradas da América portuguesa. Em Minas Gerais, a economia mineradora estimulou a vida urbana e as redes intelectuais, em meio à fiscalização da Coroa. Alguns autores estiveram ligados à Inconfidência Mineira, enquanto outros trabalharam temas coloniais em moldes épicos.",
+    "caracteristicas": [
+      "A poesia pastoril encena amores e descanso rural por meio de máscaras de pastores.",
+      "O locus amoenus apresenta um lugar ameno; o carpe diem convida a aproveitar o presente.",
+      "A busca de clareza e moderação combina referências clássicas e convenções da paisagem idealizada."
+    ],
+    "autores": [
+      "Cláudio Manuel da Costa — sonetos que reelaboram a paisagem mineira e a tradição clássica.",
+      "Tomás Antônio Gonzaga — lirismo pastoril em Marília de Dirceu.",
+      "Basílio da Gama — poesia épica de tema colonial em O Uraguai."
+    ],
+    "relevanciaProvas": "Localize marcas da idealização do campo e interprete a função de referências clássicas. Em O Uraguai, examine como a narrativa representa conflitos coloniais e os grupos envolvidos.",
+    "revisao": {
+      "contexto": "O Iluminismo e a mineração moldam o ambiente letrado do século XVIII.",
+      "estilo": "Ideal pastoril, equilíbrio clássico e retomada da epopeia.",
+      "obras": "Marília de Dirceu (Tomás Antônio Gonzaga) · O Uraguai (Basílio da Gama)"
+    }
+  },
+  {
+    "id": "romantismo",
+    "nome": "Romantismo",
+    "ordem": 1836,
+    "periodo": "Século XIX",
+    "descricao": "Depois da Independência, escritores brasileiros elaboraram imagens da nação para um público em formação. Imprensa e folhetim ampliaram a circulação do romance. Na poesia, o projeto nacionalista dividiu espaço com a expressão íntima e, mais adiante, com o engajamento abolicionista em uma sociedade escravista.",
+    "caracteristicas": [
+      "O indianismo idealiza figuras indígenas como símbolos da origem nacional.",
+      "A lírica explora saudade, solidão, amor e morte, com intensidades diferentes entre as gerações.",
+      "O romance urbano e regional representa costumes e paisagens; a poesia social apela à ação coletiva."
+    ],
+    "autores": [
+      "Gonçalves Dias — poesia indianista e lirismo da pátria.",
+      "José de Alencar — romances indianistas, urbanos e regionais.",
+      "Álvares de Azevedo — poesia ultrarromântica.",
+      "Castro Alves — poesia abolicionista."
+    ],
+    "relevanciaProvas": "As questões podem aproximar representações românticas da nação de releituras posteriores. Observe a idealização da paisagem e das personagens e, na poesia social, o efeito dos apelos ao leitor.",
+    "revisao": {
+      "contexto": "A Independência estimula a construção de imagens da nação, difundidas também pelos folhetins.",
+      "estilo": "Idealização, subjetividade, indianismo e poesia abolicionista.",
+      "obras": "Iracema (José de Alencar) · O Navio Negreiro (Castro Alves)"
+    }
+  },
+  {
+    "id": "realismo",
+    "nome": "Realismo",
+    "ordem": 1881,
+    "periodo": "Fim do século XIX",
+    "descricao": "No fim do Império brasileiro, a escravidão entrou em crise e a vida urbana se transformou. A prosa realista investigou as relações de poder e as convenções das elites, como o casamento por interesse e a dependência do prestígio social. Em Machado de Assis, a própria voz narrativa pode reproduzir e expor essas convenções.",
+    "caracteristicas": [
+      "A ironia abre distância entre o que o narrador declara e o que as ações sugerem.",
+      "A análise psicológica revela motivações contraditórias, interesses e autojustificações.",
+      "Digressões, interpelações ao leitor e perspectivas parciais podem pôr em dúvida a versão narrada."
+    ],
+    "autores": [
+      "Machado de Assis — narradores e crítica das elites em Memórias Póstumas de Brás Cubas e Dom Casmurro.",
+      "Raul Pompeia — crítica das hierarquias escolares em O Ateneu, obra que combina tendências estéticas."
+    ],
+    "relevanciaProvas": "Separe as opiniões do narrador dos indícios oferecidos pelo texto. Procure contradições, omissões e marcas de ironia antes de decidir se uma interpretação está sustentada pelo trecho.",
+    "revisao": {
+      "contexto": "A prosa do fim do Império examina o poder e as convenções das elites.",
+      "estilo": "Ironia, análise psicológica e narradores que exigem leitura crítica.",
+      "obras": "Memórias Póstumas de Brás Cubas · Dom Casmurro (Machado de Assis)"
+    }
+  },
+  {
+    "id": "naturalismo",
+    "nome": "Naturalismo",
+    "ordem": 1881,
+    "periodo": "Fim do século XIX",
+    "descricao": "Na segunda metade do século XIX, teorias europeias sobre hereditariedade, ambiente e comportamento influenciaram o romance naturalista. No Brasil do fim da escravidão e do início da República, essa prosa focalizou moradias coletivas, trabalho e conflitos sociais. Parte das explicações naturalistas incorporou preconceitos e hierarquias raciais hoje contestados.",
+    "caracteristicas": [
+      "O narrador aproxima a ficção da observação de um ambiente social e associa comportamentos ao meio e à hereditariedade.",
+      "Espaços coletivos concentram relações de trabalho, exploração e convivência.",
+      "Imagens do corpo e comparações com animais podem revelar a perspectiva determinista do narrador."
+    ],
+    "autores": [
+      "Aluísio Azevedo — habitação coletiva e exploração em O Cortiço.",
+      "Adolfo Caminha — hierarquia militar e relações sociais em Bom-Crioulo."
+    ],
+    "relevanciaProvas": "Identifique no trecho que fatores o narrador usa para explicar o comportamento. Analise a função das imagens de animalização e relacione-as aos pressupostos históricos da obra.",
+    "revisao": {
+      "contexto": "Teorias sobre meio e hereditariedade influenciam a prosa na transição para a República.",
+      "estilo": "Determinismo, espaços coletivos e imagens de animalização.",
+      "obras": "O Cortiço (Aluísio Azevedo) · Bom-Crioulo (Adolfo Caminha)"
+    }
+  },
+  {
+    "id": "pr%C3%A9-modernismo",
+    "nome": "Pré-Modernismo",
+    "ordem": 1902,
+    "periodo": "Início do século XX",
+    "descricao": "Nas primeiras décadas da República, conflitos como a Guerra de Canudos expuseram as distâncias entre o projeto oficial de modernização e a vida de diferentes populações. Escritores voltaram a atenção aos sertões, subúrbios e áreas rurais. Pré-Modernismo é uma designação didática que reúne autores com estilos e projetos diferentes.",
+    "caracteristicas": [
+      "A denúncia social inclui exclusão, violência institucional, racismo e desigualdade regional.",
+      "A representação de sertões, subúrbios e áreas rurais amplia o mapa literário brasileiro.",
+      "Reportagem, interpretação histórica, sátira e ficção podem se combinar, conforme a obra."
+    ],
+    "autores": [
+      "Euclides da Cunha — a Guerra de Canudos em Os Sertões.",
+      "Lima Barreto — crítica ao nacionalismo e à burocracia em Triste Fim de Policarpo Quaresma.",
+      "Monteiro Lobato — retratos do interior em Urupês.",
+      "Augusto dos Anjos — poesia que aproxima vocabulário científico e inquietação existencial."
+    ],
+    "relevanciaProvas": "Relacione o espaço e o conflito do trecho às contradições da Primeira República. Em uma sátira, observe como a distância entre o ideal da personagem e suas experiências produz crítica.",
+    "revisao": {
+      "contexto": "Conflitos da Primeira República expõem desigualdades no campo e nas cidades.",
+      "estilo": "Estilos variados, com crítica social e atenção a grupos marginalizados.",
+      "obras": "Os Sertões (Euclides da Cunha) · Triste Fim de Policarpo Quaresma (Lima Barreto)"
+    }
+  },
+  {
+    "id": "modernismo",
+    "nome": "Modernismo",
+    "ordem": 1922,
+    "periodo": "Século XX",
+    "descricao": "A Semana de Arte Moderna de 1922 foi um marco da renovação artística em um país marcado pela urbanização e por debates sobre a cultura nacional. Nos anos 1930, a prosa social ganhou força e a poesia ampliou seus temas. A geração posterior explorou novas possibilidades de linguagem, introspecção e construção narrativa.",
+    "caracteristicas": [
+      "Na primeira fase, verso livre, coloquialidade, humor e paródia questionam convenções acadêmicas.",
+      "O romance de 1930 explora conflitos sociais e regionais, como seca, migração e exploração.",
+      "A prosa posterior investiga percepção e linguagem, com projetos narrativos diversos."
+    ],
+    "autores": [
+      "Mário de Andrade e Oswald de Andrade — experimentação e releitura da cultura brasileira.",
+      "Graciliano Ramos e Jorge Amado — conflitos sociais na prosa de 1930.",
+      "Carlos Drummond de Andrade — cotidiano e reflexão histórica na poesia.",
+      "Clarice Lispector e João Guimarães Rosa — experimentação narrativa e linguística."
+    ],
+    "relevanciaProvas": "Identifique a ruptura formal e relacione-a ao efeito produzido. Diferencie a paródia de 1922, a crítica social de 1930 e a experimentação posterior pelas pistas do trecho.",
+    "revisao": {
+      "contexto": "A Semana de 1922 marca a renovação, seguida pelo romance social e pela experimentação narrativa.",
+      "estilo": "Linguagem coloquial, ruptura formal, crítica social e introspecção.",
+      "obras": "Macunaíma (Mário de Andrade) · Vidas Secas (Graciliano Ramos) · A Hora da Estrela (Clarice Lispector)"
+    }
+  },
+  {
+    "id": "trovadorismo",
+    "nome": "Trovadorismo",
+    "ordem": 1200,
+    "periodo": "Séculos XII a XIV",
+    "descricao": "Nas cortes medievais da Península Ibérica, trovadores compunham em galego-português textos destinados ao canto. A circulação dependia da performance e de manuscritos. Os cancioneiros preservaram parte desse repertório, que registra tanto códigos de convívio aristocrático quanto conflitos e sátiras da vida cortesã.",
+    "caracteristicas": [
+      "Na cantiga de amor, o eu lírico costuma se dirigir a uma senhora idealizada. Na de amigo, uma voz feminina encena espera, ausência ou reencontro.",
+      "Nas cantigas satíricas, o escárnio recorre à ambiguidade e o maldizer tende ao ataque direto.",
+      "Refrões e paralelismos organizam a repetição e sustentam a musicalidade."
+    ],
+    "autores": [
+      "Martim Codax — cantigas de amigo ligadas ao mar de Vigo.",
+      "D. Dinis — lírica amorosa e cantigas de amigo."
+    ],
+    "relevanciaProvas": "Identifique quem fala, a quem se dirige e como as repetições criam sentido. Compare a função do refrão com a de uma letra de música ou de um poema atual.",
+    "revisao": {
+      "contexto": "Nas cortes ibéricas medievais, poemas em galego-português são compostos para o canto.",
+      "estilo": "Cantigas de amor e de amigo, sátira de escárnio e maldizer.",
+      "obras": "Cancioneiro da Ajuda · cantigas de amigo de Martim Codax"
+    }
+  },
+  {
+    "id": "classicismo",
+    "nome": "Classicismo",
+    "ordem": 1527,
+    "periodo": "Século XVI",
+    "descricao": "O Renascimento português se desenvolveu durante a expansão marítima e a circulação europeia de textos humanistas. A lírica incorporou formas italianas, enquanto a epopeia retomou modelos da Antiguidade para narrar feitos portugueses. Em Camões, a celebração da viagem convive com reflexões sobre ambição, sofrimento e mudança.",
+    "caracteristicas": [
+      "Soneto e decassílabo dão forma a reflexões sobre amor, tempo e mudança.",
+      "A epopeia combina feitos históricos, mitologia e convenções clássicas, como a invocação.",
+      "Equilíbrio formal e elaboração racional convivem com paradoxos e tensões na experiência amorosa."
+    ],
+    "autores": [
+      "Sá de Miranda — difusão das formas italianas em Portugal.",
+      "Luís de Camões — sonetos e a epopeia Os Lusíadas."
+    ],
+    "relevanciaProvas": "Em sonetos, relacione contrastes e paradoxos ao tema do poema. Em Os Lusíadas, diferencie o acontecimento histórico, a intervenção mitológica e a avaliação que o texto faz da expansão.",
+    "revisao": {
+      "contexto": "O Renascimento português combina referências clássicas e expansão marítima.",
+      "estilo": "Soneto, equilíbrio formal e epopeia de inspiração antiga.",
+      "obras": "Os Lusíadas · sonetos de Luís de Camões"
+    }
+  },
+  {
+    "id": "parnasianismo",
+    "nome": "Parnasianismo",
+    "ordem": 1882,
+    "periodo": "Fim do século XIX",
+    "descricao": "No fim do século XIX, poetas brasileiros incorporaram referências parnasianas francesas em um meio literário ligado a jornais, salões e academias. A poesia destacou o trabalho técnico do verso. Poetas do mesmo período também escreveram sobre emoções e temas cívicos, com diferentes ênfases dentro de suas obras.",
+    "caracteristicas": [
+      "Métrica, rimas e formas fixas, como o soneto, evidenciam o trabalho de composição.",
+      "A descrição precisa de esculturas, vasos e cenas explora formas, materiais e texturas.",
+      "Referências à Antiguidade clássica e à arte ajudam a construir imagens de acabamento e permanência."
+    ],
+    "autores": [
+      "Olavo Bilac — técnica do verso e reflexão sobre o ofício poético.",
+      "Raimundo Correia — sonetos descritivos e reflexivos.",
+      "Alberto de Oliveira — descrição minuciosa de objetos."
+    ],
+    "relevanciaProvas": "Relacione recursos formais à imagem construída pelo poema. Compare o detalhamento de um objeto parnasiano à sugestão sonora e sensorial típica do Simbolismo.",
+    "revisao": {
+      "contexto": "A poesia brasileira do fim do século XIX assimila modelos franceses.",
+      "estilo": "Rigor métrico, descrição precisa e valorização do trabalho formal.",
+      "obras": "Profissão de Fé (Olavo Bilac) · Vaso Grego (Alberto de Oliveira)"
+    }
+  },
+  {
+    "id": "simbolismo",
+    "nome": "Simbolismo",
+    "ordem": 1893,
+    "periodo": "Fim do século XIX e início do século XX",
+    "descricao": "Nas últimas décadas do século XIX, o Simbolismo brasileiro incorporou experiências da poesia europeia e explorou dimensões subjetivas, espirituais e sensoriais. A publicação de Missal e Broquéis, de Cruz e Sousa, em 1893, tornou-se um marco. A poesia do período coexistiu com o prestígio parnasiano e com uma sociedade marcada pelo racismo após a abolição.",
+    "caracteristicas": [
+      "Aliterações, assonâncias e repetições criam efeitos de musicalidade.",
+      "A sinestesia associa sensações de campos distintos, como som e cor.",
+      "Imagens recorrentes e ambíguas sugerem estados interiores, desejo de transcendência ou angústia."
+    ],
+    "autores": [
+      "Cruz e Sousa — musicalidade, imagens sensoriais e tensões espirituais em Broquéis.",
+      "Alphonsus de Guimaraens — morte, devoção e transcendência na lírica."
+    ],
+    "relevanciaProvas": "Mostre como a repetição de sons participa do sentido. Em questões de interpretação, localize as sensações combinadas e explique o que a imagem sugere na passagem.",
+    "revisao": {
+      "contexto": "No fim do século XIX, poetas brasileiros exploram a subjetividade e a espiritualidade.",
+      "estilo": "Musicalidade, sugestão, sinestesia e imagens simbólicas.",
+      "obras": "Broquéis (Cruz e Sousa) · Kiriale (Alphonsus de Guimaraens)"
+    }
+  },
+  {
+    "id": "contempor%C3%A2neo",
+    "nome": "Contemporâneo",
+    "ordem": 1960,
+    "periodo": "Segunda metade do século XX em diante",
+    "descricao": "Desde a segunda metade do século XX, ditadura, redemocratização e transformações urbanas atravessam a produção literária brasileira. Diários, romances, poesia oral e publicações periféricas ampliam os circuitos de circulação. Autores de diferentes trajetórias abordam a memória de violências, a desigualdade, as migrações e a formação de identidades.",
+    "caracteristicas": [
+      "Diário, relato autobiográfico e ficção podem dialogar para elaborar experiências individuais e coletivas.",
+      "A oralidade e a performance têm papel importante em saraus, slams e projetos de escrita.",
+      "Mudanças de ponto de vista, narrativas fragmentadas e diferentes registros de linguagem exploram disputas de memória e pertencimento."
+    ],
+    "autores": [
+      "Carolina Maria de Jesus — cotidiano, fome e desigualdade em Quarto de Despejo.",
+      "Conceição Evaristo — memória, racismo e experiência de mulheres negras em Olhos d’Água.",
+      "Milton Hatoum — memória familiar, migração e cidade em Dois Irmãos."
+    ],
+    "relevanciaProvas": "Observe quem conta a história, de onde fala e como o gênero textual organiza a experiência. Em comparações, relacione memória, oralidade ou ponto de vista às tensões sociais presentes no trecho.",
+    "revisao": {
+      "contexto": "Ditadura, redemocratização e mudanças urbanas atravessam a produção recente.",
+      "estilo": "Pluralidade de vozes, memória, oralidade e experimentação narrativa.",
+      "obras": "Quarto de Despejo (Carolina Maria de Jesus) · Ponciá Vicêncio (Conceição Evaristo)"
+    }
+  }
+]

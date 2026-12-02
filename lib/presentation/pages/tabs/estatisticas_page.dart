@@ -1,242 +1,161 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+
 import '../../../core/theme/colors.dart';
+import '../../../data/repositories/progresso_repository.dart';
+import '../../../domain/models/movimento_literario.dart';
 
 class EstatisticasPage extends StatelessWidget {
-  const EstatisticasPage({super.key});
+  const EstatisticasPage({
+    super.key,
+    required this.progresso,
+    required this.movimentos,
+  });
+
+  final ProgressoRepository progresso;
+  final Future<List<MovimentoLiterario>> movimentos;
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.all(16.0),
-      children: [
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: Row(
-            children: [
-              _buildFilterChip('Todos', isSelected: true),
-              _buildFilterChip('Quinhentismo'),
-              _buildFilterChip('Barroco'),
-              _buildFilterChip('Realismo'),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-        Container(
+    final desempenho = progresso.desempenho;
+    final acertos = desempenho.values.fold(
+      0,
+      (soma, item) => soma + item.acertos,
+    );
+    final total = desempenho.values.fold(0, (soma, item) => soma + item.total);
+    final concluidos = progresso.modulos;
+    return FutureBuilder<List<MovimentoLiterario>>(
+      future: movimentos,
+      builder: (context, snapshot) {
+        final lista = snapshot.data ?? [];
+        final modulos = lista
+            .where((item) => concluidos.contains(item.id))
+            .length;
+        return ListView(
           padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: AppColors.secondary,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: Colors.white12),
-          ),
-          child: Column(
-            children: [
-              const Text(
-                'PROGRESSO GERAL',
-                style: TextStyle(
-                  color: AppColors.purpleLight,
-                  fontSize: 11,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: 0.5,
-                ),
-              ),
-              const Text(
-                '65%',
-                style: TextStyle(
-                  fontSize: 36,
-                  fontWeight: FontWeight.bold,
-                  color: AppColors.textPrimary,
-                  fontStyle: FontStyle.italic,
-                ),
-              ),
-              const SizedBox(height: 8),
-              ClipRRect(
-                borderRadius: BorderRadius.circular(4),
-                child: const LinearProgressIndicator(
-                  value: 0.65,
-                  minHeight: 8,
-                  backgroundColor: AppColors.primary,
-                  color: AppColors.accent,
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 12),
-        Row(
           children: [
-            Expanded(child: _buildMetricCard('QUESTÕES\nREALIZADAS', '139')),
-            const SizedBox(width: 8),
-            Expanded(child: _buildMetricCard('TAXA DE\nACERTO', '82%')),
-            const SizedBox(width: 8),
-            Expanded(child: _buildMetricCard('RANKING', '7º')),
-          ],
-        ),
-        const SizedBox(height: 12),
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: AppColors.secondary,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: Colors.white12),
-          ),
-          child: const Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+            _MetaDeHoje(progresso: progresso),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Progresso geral',
+                      style: Theme.of(context).textTheme.titleLarge,
+                    ),
+                    Text('$modulos de ${lista.length} módulos concluídos'),
+                    const SizedBox(height: 8),
+                    LinearProgressIndicator(
+                      value: lista.isEmpty ? 0 : modulos / lista.length,
+                    ),
+                    const SizedBox(height: 12),
+                    Text(
+                      progresso.salvas.length == 1
+                          ? '1 obra salva'
+                          : '${progresso.salvas.length} obras salvas',
+                    ),
+                    Text('$total questões respondidas'),
+                    Text(
+                      '$acertos acertos · ${total == 0 ? 0 : (100 * acertos / total).round()}% de aproveitamento',
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            Card(
+              child: Column(
                 children: [
-                  Text(
-                    'TEMPO DE ESTUDO',
-                    style: TextStyle(
-                      color: AppColors.purpleLight,
-                      fontSize: 11,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                  SizedBox(height: 4),
-                  Text(
-                    '42h 15m',
-                    style: TextStyle(
-                      fontSize: 24,
-                      fontWeight: FontWeight.bold,
-                      color: AppColors.textPrimary,
-                      fontStyle: FontStyle.italic,
-                    ),
-                  ),
+                  const ListTile(title: Text('Desempenho por movimento')),
+                  if (snapshot.hasError)
+                    const ListTile(title: Text('Movimentos indisponíveis.'))
+                  else if (!snapshot.hasData)
+                    const LinearProgressIndicator()
+                  else
+                    for (final movimento in lista)
+                      ListTile(
+                        title: Text(movimento.nome),
+                        subtitle: Text(
+                          '${desempenho[movimento.id]?.acertos ?? 0} acertos em '
+                          '${desempenho[movimento.id]?.total ?? 0} questões',
+                        ),
+                        trailing: concluidos.contains(movimento.id)
+                            ? const Icon(
+                                Icons.check_circle,
+                                color: AppColors.accent,
+                                semanticLabel: 'Módulo concluído',
+                              )
+                            : null,
+                      ),
                 ],
               ),
-              Text(
-                '+4 horas essa\nsemana',
-                textAlign: TextAlign.right,
-                style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: AppColors.secondary,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: Colors.white12),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Text(
-                'DESEMPENHO POR MOVIMENTO',
-                style: TextStyle(
-                  color: AppColors.purpleLight,
-                  fontSize: 12,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: 0.5,
-                ),
-              ),
-              const SizedBox(height: 16),
-              _buildDesempenhoBar('Quinhentismo', 0.92, '92%'),
-              _buildDesempenhoBar('Barroco', 0.50, '50%'),
-              _buildDesempenhoBar('Arcadismo', 0.75, '75%'),
-              _buildDesempenhoBar('Romantismo', 0.20, '20%'),
-              _buildDesempenhoBar('Modernismo', 0.88, '88%'),
-            ],
-          ),
-        ),
-      ],
+            ),
+          ],
+        );
+      },
     );
   }
+}
 
-  Widget _buildFilterChip(String label, {bool isSelected = false}) {
-    return Container(
-      margin: const EdgeInsets.only(right: 8),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      decoration: BoxDecoration(
-        color: isSelected ? AppColors.purpleLight : Colors.transparent,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppColors.purpleLight : Colors.white38,
-        ),
-      ),
-      child: Text(
-        label,
-        style: TextStyle(
-          color: isSelected ? AppColors.primary : AppColors.textPrimary,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          fontSize: 13,
-        ),
-      ),
-    );
+class _MetaDeHoje extends StatefulWidget {
+  const _MetaDeHoje({required this.progresso});
+
+  final ProgressoRepository progresso;
+
+  @override
+  State<_MetaDeHoje> createState() => _MetaDeHojeState();
+}
+
+class _MetaDeHojeState extends State<_MetaDeHoje> {
+  Timer? _viradaDoDia;
+
+  @override
+  void initState() {
+    super.initState();
+    _acompanharDia();
   }
 
-  Widget _buildMetricCard(String title, String value) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 8),
-      decoration: BoxDecoration(
-        color: AppColors.secondary,
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: Colors.white12),
-      ),
-      child: Column(
-        children: [
-          Text(
-            title,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              color: AppColors.purpleLight,
-              fontSize: 9,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            value,
-            style: const TextStyle(
-              fontSize: 26,
-              fontWeight: FontWeight.bold,
-              color: AppColors.textPrimary,
-              fontStyle: FontStyle.italic,
-            ),
-          ),
-        ],
-      ),
-    );
+  void _acompanharDia() {
+    final agora = DateTime.now();
+    final amanha = DateTime(agora.year, agora.month, agora.day + 1);
+    _viradaDoDia = Timer(amanha.difference(agora), () {
+      setState(() {});
+      _acompanharDia();
+    });
   }
 
-  Widget _buildDesempenhoBar(String label, double progress, String percentage) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12.0),
-      child: Column(
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Text(
-                label,
-                style: const TextStyle(
-                  color: AppColors.textPrimary,
-                  fontSize: 13,
-                ),
-              ),
-              Text(
-                percentage,
-                style: const TextStyle(
-                  color: AppColors.textSecondary,
-                  fontSize: 12,
-                ),
-              ),
+  @override
+  void dispose() {
+    _viradaDoDia?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final feitas = widget.progresso.respostasNaData(DateTime.now());
+    final meta = widget.progresso.metaDiaria;
+    final rotulo = '$feitas de $meta questões respondidas hoje';
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Meta de hoje', style: Theme.of(context).textTheme.titleLarge),
+            Text(rotulo),
+            const SizedBox(height: 8),
+            LinearProgressIndicator(
+              value: feitas.clamp(0, meta) / meta,
+              semanticsLabel: rotulo,
+            ),
+            if (feitas >= meta) ...[
+              const SizedBox(height: 8),
+              const Text('Meta atingida!'),
             ],
-          ),
-          const SizedBox(height: 4),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(4),
-            child: LinearProgressIndicator(
-              value: progress,
-              minHeight: 6,
-              backgroundColor: AppColors.primary,
-              color: AppColors.accent,
-            ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

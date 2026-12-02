@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "humanismo-001",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "Em Auto da Barca do Inferno, o julgamento das personagens permite sobretudo…",
+    "alternativas": [
+      "satirizar comportamentos de diferentes grupos sociais.",
+      "descrever a fauna do Brasil.",
+      "idealizar a vida no campo."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Gil Vicente usa personagens-tipo e a alegoria do julgamento para criticar vícios sociais."
+  },
+  {
+    "id": "quinhentismo-001",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Qual finalidade caracteriza a carta de Pero Vaz de Caminha?",
+    "alternativas": [
+      "Narrar a vida urbana do Segundo Reinado.",
+      "Relatar à Coroa portuguesa o contato inicial com a terra e seus habitantes.",
+      "Defender uma estética de vanguarda."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A carta registra impressões da expedição e comunica a chegada ao território à Coroa."
+  },
+  {
+    "id": "barroco-001",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Por que Vieira se dirige aos peixes no Sermão de Santo Antônio aos Peixes?",
+    "alternativas": [
+      "Para classificar espécies marinhas.",
+      "Para defender o isolamento pastoral.",
+      "Para criticar indiretamente as condutas humanas."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Os peixes funcionam como figuras argumentativas que expõem comportamentos humanos."
+  },
+  {
+    "id": "arcadismo-001",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Que convenção árcade aparece em Marília de Dirceu?",
+    "alternativas": [
+      "A construção de uma voz poética pastoril.",
+      "A observação determinista de uma habitação coletiva.",
+      "O uso de um narrador que escreve depois de morto."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Dirceu e Marília integram a convenção pastoril, que projeta o amor em um cenário rural idealizado."
+  },
+  {
+    "id": "romantismo-001",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Como Iracema participa do projeto indianista?",
+    "alternativas": [
+      "Apresenta um inventário documental da colonização.",
+      "Usa uma narrativa de encontro entre indígenas e portugueses para imaginar a origem nacional.",
+      "Retrata uma comunidade urbana por meio do determinismo biológico."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O romance constrói uma narrativa simbólica de origem nacional e idealiza a protagonista indígena."
+  },
+  {
+    "id": "realismo-001",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em Dom Casmurro, por que é importante observar quem narra a história?",
+    "alternativas": [
+      "Porque o narrador é um observador neutro com acesso a todas as consciências.",
+      "Porque Capitu narra as lembranças de Bento.",
+      "Porque Bento reconstrói os acontecimentos de seu próprio ponto de vista."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Bento Santiago controla o relato e interpreta as ações de Capitu, o que exige uma leitura crítica de sua versão."
+  },
+  {
+    "id": "naturalismo-001",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Qual aspecto de O Cortiço exemplifica a estética naturalista?",
+    "alternativas": [
+      "A influência do ambiente coletivo sobre a conduta das personagens.",
+      "A idealização da paisagem pastoril.",
+      "A criação de um herói medieval exemplar."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A habitação coletiva organiza a narrativa e permite explorar como o meio condiciona as personagens."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-001",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Qual conflito é analisado em Os Sertões?",
+    "alternativas": [
+      "A Inconfidência Mineira.",
+      "A Guerra de Canudos.",
+      "A Guerra do Paraguai."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "Euclides da Cunha analisa Canudos e relaciona o conflito ao território e à sociedade sertaneja."
+  },
+  {
+    "id": "modernismo-001",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Que procedimento caracteriza Macunaíma?",
+    "alternativas": [
+      "A imitação rígida das convenções pastoris clássicas.",
+      "A descrição da colônia em carta oficial.",
+      "A combinação de mitos, registros de fala e referências de diferentes regiões."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Mário de Andrade combina materiais culturais heterogêneos para construir uma narrativa experimental sobre o Brasil."
+  },
+  {
+    "id": "modernismo-002",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Como Vidas Secas representa a vulnerabilidade da família de Fabiano?",
+    "alternativas": [
+      "Por meio da idealização da seca como retiro voluntário.",
+      "Pela ação conjunta da seca, da pobreza e da exploração do trabalho.",
+      "Pelo acesso da família a terras e salários estáveis."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O romance relaciona as condições ambientais à desigualdade e à exploração sofridas pelos retirantes."
+  },
+  {
+    "id": "romantismo-002",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Qual tema organiza o protesto de O Navio Negreiro?",
+    "alternativas": [
+      "A defesa da catequese colonial.",
+      "A exaltação da vida pastoril.",
+      "A violência do tráfico de pessoas escravizadas."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Castro Alves dramatiza a travessia para denunciar a violência do tráfico escravista."
+  },
+  {
+    "id": "trovadorismo-001",
+    "movimentoId": "trovadorismo",
+    "movimento": "Trovadorismo",
+    "enunciado": "Em uma cantiga, uma jovem pergunta às ondas de Vigo se viram o rapaz que ela espera. Que função o mar desempenha na composição?",
+    "alternativas": [
+      "Torna-se interlocutor da jovem e dá forma à espera.",
+      "Serve como prova documental de uma viagem comercial.",
+      "Marca a mudança de um relato militar para outro.",
+      "Fornece o cenário de uma disputa entre navegadores."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Ao dirigir a pergunta às ondas, a voz lírica transforma a paisagem em interlocutora. A falta de resposta mantém a incerteza da jovem e intensifica a saudade, motivo recorrente nas cantigas de amigo."
+  },
+  {
+    "id": "trovadorismo-002",
+    "movimentoId": "trovadorismo",
+    "movimento": "Trovadorismo",
+    "enunciado": "Um trovador chama de generoso um anfitrião que, segundo os demais versos, nunca oferece alimento aos convidados. O que aproxima o texto de uma cantiga de escárnio?",
+    "alternativas": [
+      "A censura indireta produzida pelo contraste entre elogio e conduta.",
+      "A queixa de amor dirigida a uma senhora.",
+      "A identificação explícita do alvo em uma acusação literal.",
+      "A conversa entre amigas sobre um encontro adiado."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O elogio aparente adquire sentido contrário quando lido junto à descrição da avareza. A crítica depende dessa dupla leitura, procedimento característico do escárnio."
+  },
+  {
+    "id": "trovadorismo-003",
+    "movimentoId": "trovadorismo",
+    "movimento": "Trovadorismo",
+    "enunciado": "Em uma cantiga de amor, o sujeito se declara servidor da dama e sofre sem conseguir aproximar-se dela. Que relação está implícita nessa imagem?",
+    "alternativas": [
+      "A autonomia da dama em relação à voz poética.",
+      "A transposição da hierarquia cortês para o vínculo amoroso.",
+      "A reciprocidade pública de um contrato matrimonial.",
+      "A negociação de um acordo entre famílias rivais."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A linguagem de serviço coloca a dama em posição elevada e o amante em posição subordinada. Assim, a cantiga mobiliza a hierarquia cortês para expressar a distância que alimenta a coita amorosa."
+  },
+  {
+    "id": "trovadorismo-004",
+    "movimentoId": "trovadorismo",
+    "movimento": "Trovadorismo",
+    "enunciado": "Um poema alterna estrofes iniciadas por perguntas semelhantes e encerra cada uma com a mesma frase sobre o amado. Qual é o efeito desse arranjo em uma cantiga de amigo?",
+    "alternativas": [
+      "Trocar a voz feminina pela do trovador a cada estrofe.",
+      "Indicar que cada estrofe trata de um amado diferente.",
+      "Combinar variação e retorno para dar ritmo à insistência da voz lírica.",
+      "Transformar a espera em uma sucessão de fatos comprovados."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A retomada de estruturas semelhantes produz paralelismo e a frase recorrente atua como refrão. Juntos, esses recursos dão musicalidade ao texto e fazem a espera retornar a cada estrofe."
+  },
+  {
+    "id": "trovadorismo-005",
+    "movimentoId": "trovadorismo",
+    "movimento": "Trovadorismo",
+    "enunciado": "Um pesquisador apresenta uma cantiga de despedida composta por um trovador cuja voz poética é a de uma moça. Como interpretar essa diferença?",
+    "alternativas": [
+      "Como construção de uma personagem lírica distinta de quem compõe.",
+      "Como evidência de que a autoria atribuída está errada.",
+      "Como prova de que a composição foi escrita a duas mãos.",
+      "Como relato autobiográfico narrado por uma testemunha."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Nas cantigas de amigo, a autoria e a voz encenada ocupam planos diferentes. Um trovador pode compor a fala de uma moça para desenvolver, em perspectiva feminina, motivos como ausência e reencontro."
+  },
+  {
+    "id": "humanismo-002",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "No teatro vicentino, um fidalgo chega ao cais acompanhado de um pajem que lhe carrega a cadeira. Que função cênica tem esse objeto no julgamento do personagem?",
+    "alternativas": [
+      "Materializar um privilégio que ele pretende conservar diante da morte.",
+      "Assinalar sua disposição para abandonar as distinções sociais.",
+      "Comprovar a inocência do pajem por meio de uma prova material.",
+      "Representar a proteção religiosa concedida à nobreza."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A cadeira torna visível a distinção social do fidalgo e sua expectativa de tratamento privilegiado. O julgamento expõe o descompasso entre a importância terrena do personagem e o valor moral de sua conduta."
+  },
+  {
+    "id": "humanismo-003",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "Na Crônica de D. João I, Fernão Lopes representa a agitação da população de Lisboa em meio à crise dinástica. O que essa escolha permite ao cronista?",
+    "alternativas": [
+      "Trocar a narrativa de conflitos por uma genealogia das famílias nobres.",
+      "Representar a multidão como agente no conflito político.",
+      "Restringir a noção de história aos atos oficiais da corte.",
+      "Organizar a crise como uma sucessão de profecias cumpridas."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A presença dos habitantes nas ruas mostra a dimensão coletiva da crise. O episódio amplia o campo da crônica ao dar papel narrativo às ações populares, ao lado dos atos das lideranças."
+  },
+  {
+    "id": "humanismo-004",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "Na Farsa de Inês Pereira, a protagonista prefere inicialmente um pretendente de aparência refinada e descobre no casamento um marido opressor. Como essa inversão constrói a crítica?",
+    "alternativas": [
+      "Justifica a opressão como requisito da ascensão social.",
+      "Explica o conflito como simples incompatibilidade de gostos.",
+      "Expõe a distância entre o refinamento exibido e a conduta cotidiana.",
+      "Confirma que o prestígio social é um critério seguro de escolha."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O comportamento do marido desmonta a imagem que atraiu Inês. A farsa obtém efeito cômico e crítico ao contrapor as credenciais sociais do pretendente ao exercício da autoridade dentro de casa."
+  },
+  {
+    "id": "humanismo-005",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "Um ator interpreta um sapateiro que tenta justificar sua conduta após a morte. Por que a presença de objetos do ofício pode ser relevante em um auto vicentino?",
+    "alternativas": [
+      "Ajuda a ligar o julgamento da figura aos abusos de sua prática social.",
+      "Mostra que a habilidade manual é a virtude julgada no cais.",
+      "Situa a peça no universo dos manuais de artesanato.",
+      "Substitui as falas do personagem por um inventário neutro."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Os objetos identificam rapidamente o ofício e remetem ao modo como a personagem agia em vida. A figura individual torna legível uma crítica social por meio de elementos concretos de cena."
+  },
+  {
+    "id": "humanismo-006",
+    "movimentoId": "humanismo",
+    "movimento": "Humanismo",
+    "enunciado": "Uma peça vicentina combina o destino cristão das almas com diálogos cômicos sobre comportamentos cotidianos. Que leitura histórica essa combinação favorece?",
+    "alternativas": [
+      "A de que repertórios medievais conviviam com a observação crítica da sociedade.",
+      "A de que a cena portuguesa havia rompido com toda referência religiosa.",
+      "A de que os episódios cômicos anulavam o juízo moral do auto.",
+      "A de que a representação buscava reconstruir o teatro greco-romano."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O esquema cristão do julgamento preserva uma tradição medieval, enquanto os diálogos dramatizam contradições sociais reconhecíveis. O interesse pela conduta das personagens se articula ao repertório religioso."
+  },
+  {
+    "id": "classicismo-001",
+    "movimentoId": "classicismo",
+    "movimento": "Classicismo",
+    "enunciado": "Em Os Lusíadas, deuses do Olimpo discutem se devem favorecer a viagem de Vasco da Gama. Que efeito produz a intervenção dessas figuras na narrativa?",
+    "alternativas": [
+      "Reduz a expedição a um episódio de comédia mitológica.",
+      "Insere um empreendimento português no repertório formal da epopeia antiga.",
+      "Trata os navegadores como personagens da história grega.",
+      "Explica os acontecimentos como se fossem anotações de bordo."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Camões recria o recurso épico à intervenção divina e faz da viagem matéria de uma epopeia renascentista. O plano mitológico amplia a escala narrativa do acontecimento histórico."
+  },
+  {
+    "id": "classicismo-002",
+    "movimentoId": "classicismo",
+    "movimento": "Classicismo",
+    "enunciado": "Ao despedir-se a armada, o Velho do Restelo denuncia a ambição por fama e os custos da viagem. Qual é o efeito de sua fala no poema?",
+    "alternativas": [
+      "Explica como as técnicas náuticas eliminaram os perigos.",
+      "Substitui a viagem por uma narrativa de combate interno.",
+      "Insere uma perspectiva crítica no interior da celebração épica.",
+      "Confirma a unanimidade da população em torno da expedição."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A fala interpela os que glorificam a expansão ao lembrar suas perdas e motivações. Por aparecer dentro do próprio poema épico, ela torna mais tensa a relação entre grandeza e custo humano."
+  },
+  {
+    "id": "classicismo-003",
+    "movimentoId": "classicismo",
+    "movimento": "Classicismo",
+    "enunciado": "Em um soneto camoniano, o amor é apresentado por imagens em que dor e prazer coexistem. O que a forma argumentativa dessas imagens permite examinar?",
+    "alternativas": [
+      "A dificuldade de definir uma experiência por meio de categorias unívocas.",
+      "A origem biográfica exata de cada imagem amorosa.",
+      "A superioridade do raciocínio matemático sobre a expressão lírica.",
+      "A dissolução de qualquer estrutura no relato dos afetos."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "As formulações paradoxais organizam o poema como uma investigação do amor. O soneto dá forma rigorosa a uma experiência cuja contradição reaparece em cada tentativa de defini-la."
+  },
+  {
+    "id": "classicismo-004",
+    "movimentoId": "classicismo",
+    "movimento": "Classicismo",
+    "enunciado": "Na epopeia camoniana, o gigante Adamastor surge na passagem por um cabo perigoso. Como o episódio articula geografia e invenção?",
+    "alternativas": [
+      "Personifica o obstáculo marítimo e dá corpo ao temor dos navegantes.",
+      "Emprega a paisagem para identificar o local de um torneio cortês.",
+      "Reproduz em forma literal um manual de navegação.",
+      "Usa o gigante como metáfora exclusiva da saudade amorosa."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O cabo ganha voz e corpo no gigante, que transforma perigos da travessia em confronto narrativo. O recurso liga a experiência geográfica ao imaginário mitológico da epopeia."
+  },
+  {
+    "id": "classicismo-005",
+    "movimentoId": "classicismo",
+    "movimento": "Classicismo",
+    "enunciado": "Um soneto distribui a apresentação de um tema em dois quartetos e desenvolve uma inflexão reflexiva nos tercetos. Que leitura da forma é mais adequada?",
+    "alternativas": [
+      "A passagem entre estrofes indica mudança obrigatória de narrador.",
+      "A arquitetura formal pode organizar a progressão do raciocínio lírico.",
+      "A estrofação torna os versos independentes da ideia central.",
+      "A divisão regular impõe necessariamente um sentido religioso ao tema."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A mudança entre quartetos e tercetos pode marcar uma alteração no modo de tratar o tema. Nesse caso, a forma ajuda a fazer a reflexão avançar dentro do poema."
+  },
+  {
+    "id": "quinhentismo-002",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Em uma descrição colonial, o observador enumera aspectos da terra e estima o que poderia ser produzido nela. Por que interessa saber para quem o relato foi escrito?",
+    "alternativas": [
+      "Porque a descrição sempre busca entreter leitores ficcionais.",
+      "Porque o narrador se declara indiferente aos usos da terra.",
+      "Porque expectativas administrativas e econômicas orientam a seleção dos detalhes.",
+      "Porque o destinatário determina o clima descrito."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A descrição escolhe o que informar conforme os interesses do destinatário. A atenção a recursos ou possibilidades de cultivo revela a finalidade do documento e ajuda a reconhecer seu ponto de vista."
+  },
+  {
+    "id": "quinhentismo-003",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Em um auto de catequese, personagens alegóricas representam valores cristãos, e a encenação mobiliza idiomas conhecidos do público. Que estratégia aparece nessa combinação?",
+    "alternativas": [
+      "Adequar os meios de comunicação para transmitir uma doutrina.",
+      "Transferir o controle da doutrina às personagens condenadas.",
+      "Restringir a catequese a um exercício de tradução escolar.",
+      "Separar o espetáculo da instrução religiosa."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A alegoria torna visíveis os valores em conflito, enquanto o uso de idiomas compreendidos pela audiência facilita a comunicação. A aproximação cultural funciona dentro de um projeto de conversão."
+  },
+  {
+    "id": "quinhentismo-004",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Uma exposição reúne uma carta de viagem e um auto de catequese do século XVI. Que critério diferencia suas funções predominantes?",
+    "alternativas": [
+      "A situação comunicativa, pois um texto reporta observações e o outro dramatiza ensinamentos.",
+      "O cenário, pois apenas o auto menciona o território colonial.",
+      "A autoria, pois cartas eram anônimas e autos tinham autor conhecido.",
+      "A estrutura, pois toda carta tem versos e todo auto é escrito em prosa."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A carta organiza observações para um destinatário ausente. O auto mobiliza ações e falas para ensinar diante de uma audiência. A distinção decorre de finalidade e circulação."
+  },
+  {
+    "id": "quinhentismo-005",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Um cronista chama de ausência de governo uma organização política que ele não compreende. O que um leitor pode inferir desse modo de descrever?",
+    "alternativas": [
+      "Que o cronista adotou os critérios políticos da comunidade observada.",
+      "Que a interpretação projeta categorias europeias sobre a experiência indígena.",
+      "Que a cronologia do encontro foi registrada com exatidão.",
+      "Que o relato foi necessariamente produzido como sátira."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A descrição decifra o observado a partir do que o cronista conhece. Tomá-la como documento exige considerar tanto a informação registrada quanto os limites culturais de seu enquadramento."
+  },
+  {
+    "id": "quinhentismo-006",
+    "movimentoId": "quinhentismo",
+    "movimento": "Quinhentismo",
+    "enunciado": "Em textos de viagem, a promessa de fertilidade pode aparecer ao lado de observações sobre a conversão dos habitantes. Que aspecto do empreendimento colonial se evidencia?",
+    "alternativas": [
+      "A centralidade exclusiva da curiosidade científica.",
+      "A igualdade entre os objetivos religiosos dos grupos envolvidos.",
+      "A articulação, no olhar do colonizador, entre exploração da terra e projeto religioso.",
+      "A separação entre os administradores e todos os interesses econômicos."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A valorização da fertilidade indica interesse pelo aproveitamento do território. A expectativa de conversão inscreve o mesmo contato em um programa religioso, mostrando a coexistência das duas finalidades."
+  },
+  {
+    "id": "barroco-002",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Em um soneto devocional, um pecador sustenta que a grandeza da misericórdia divina se manifesta ao perdoar grandes faltas. Como o argumento organiza a súplica?",
+    "alternativas": [
+      "Converte a dimensão da culpa em motivo para invocar o perdão.",
+      "Apresenta o pecado como prova de inocência.",
+      "Julga o arrependimento irrelevante para a situação.",
+      "Transforma a súplica numa descrição da paisagem."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "O eu lírico parte de uma tensão: quanto maior a culpa, maior o perdão a pedir. O encadeamento lógico dá força à súplica ao associar o caso particular a um atributo divino."
+  },
+  {
+    "id": "barroco-003",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Um pregador apresenta diferentes sentidos da palavra semente a partir de uma parábola e deduz deles deveres do pregador e do ouvinte. Qual estratégia predomina?",
+    "alternativas": [
+      "O desdobramento de uma imagem bíblica em argumento.",
+      "A enumeração de detalhes ornamentais sem consequência para a tese.",
+      "A substituição da reflexão por uma cronologia da agricultura.",
+      "A imitação de um diálogo amoroso medieval."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A imagem inicial fornece um eixo para relacionar conceitos e sustentar conclusões sobre a pregação. Esse trabalho de raciocínio com os sentidos da imagem aproxima-se do conceptismo."
+  },
+  {
+    "id": "barroco-004",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Em um poema, o brilho de um rosto se converte em cinza na projeção do futuro. Que questão a imagem põe em relevo?",
+    "alternativas": [
+      "A oposição entre campo e cidade como origem dos conflitos.",
+      "A instabilidade da beleza corporal diante do tempo.",
+      "A necessidade de conservar a aparência como prova de virtude.",
+      "A possibilidade de vencer a morte pela precisão da descrição."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A passagem do brilho à cinza aproxima beleza e decomposição em uma mesma imagem. O contraste dá forma à consciência da finitude, recorrente na poesia barroca."
+  },
+  {
+    "id": "barroco-005",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Uma sátira atribuída a Gregório de Matos contrapõe títulos respeitáveis e práticas de corrupção. Que efeito tem essa oposição?",
+    "alternativas": [
+      "Iguala o reconhecimento público ao mérito privado.",
+      "Defende que o prestígio se distribui de modo imparcial.",
+      "Expõe a distância entre a imagem pública e a conduta.",
+      "Acrescenta informações para reconstruir a genealogia dos retratados."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "Quando títulos honrosos aparecem junto a ações desonestas, o leitor é levado a rever a autoridade de quem os ostenta. A sátira faz do contraste uma arma contra a hipocrisia."
+  },
+  {
+    "id": "barroco-006",
+    "movimentoId": "barroco",
+    "movimento": "Barroco",
+    "enunciado": "Considere a imagem autoral “No espelho da noite, a lua é prata; na prata fria, a noite se orna”. Que recurso organiza o efeito associado ao cultismo?",
+    "alternativas": [
+      "O encadeamento de metáforas e a retomada engenhosa dos termos.",
+      "A apresentação de provas verificáveis em ordem cronológica.",
+      "A formulação de uma conclusão a partir de uma regra moral.",
+      "A descrição direta de um objeto sem deslocamentos de sentido."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "As imagens associam noite, espelho, lua e prata, com palavras retomadas em novas relações. O efeito nasce do trabalho com o arranjo verbal e a ornamentação figurada."
+  },
+  {
+    "id": "arcadismo-002",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Em uma lira árcade, o pastor imagina poucos bens, uma companheira e uma vida longe dos centros de poder. Que ideal dá coerência à cena?",
+    "alternativas": [
+      "A simplicidade como medida de uma existência desejável.",
+      "O isolamento como resposta a uma condenação jurídica.",
+      "A prosperidade urbana como realização do pastor.",
+      "O trabalho rural como experimentação científica."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A escolha de bens modestos e a valorização da companhia compõem um ideal de suficiência. O campo funciona como espaço imaginado de uma vida equilibrada."
+  },
+  {
+    "id": "arcadismo-003",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Um poeta letrado da região mineradora assina versos com um nome de pastor e apresenta a montanha local como cenário bucólico. Que leitura explica esse procedimento?",
+    "alternativas": [
+      "A montanha obriga o poema a funcionar como mapa.",
+      "A convenção pastoril permite reelaborar poeticamente a paisagem local.",
+      "O nome registra a profissão efetiva de quem escreve.",
+      "A poesia substitui a paisagem observada por um documento histórico."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "O pseudônimo pastoril faz parte de uma convenção literária. Com ele, um escritor da sociedade mineradora pode reinscrever elementos do ambiente local num repertório bucólico de origem clássica."
+  },
+  {
+    "id": "arcadismo-004",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Em O Uraguai, Basílio da Gama narra conflitos nos Sete Povos das Missões e dá destaque ao destino de personagens indígenas. Que interpretação considera a tensão do poema?",
+    "alternativas": [
+      "A presença indígena implica adesão integral à política dos jesuítas.",
+      "O sofrimento indígena desaparece do relato por se tratar de uma epopeia.",
+      "A representação do sofrimento indígena convive com uma perspectiva antijesuítica.",
+      "A obra apresenta o conflito como uma conversa pastoril sem dimensão política."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A crítica aos jesuítas participa do enquadramento político do poema. A atenção a personagens indígenas dá densidade ao conflito e impede que a narrativa seja reduzida a um elenco de vitórias."
+  },
+  {
+    "id": "arcadismo-005",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Um eu lírico convida a amada a aproveitar a juventude antes que o tempo altere a aparência de ambos. Qual tópico clássico é reelaborado nesse convite?",
+    "alternativas": [
+      "O carpe diem, que vincula a passagem do tempo à valorização do presente.",
+      "O locus amoenus, que explica a composição exclusivamente pelo cenário.",
+      "O fugere urbem, que organiza a cena em torno da fuga da cidade.",
+      "A aurea mediocritas, que exige a renúncia de todo prazer."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "O convite surge em resposta à passagem do tempo. O tópico do carpe diem transforma a consciência de que a juventude passa em motivo para usufruir do presente."
+  },
+  {
+    "id": "arcadismo-006",
+    "movimentoId": "arcadismo",
+    "movimento": "Arcadismo",
+    "enunciado": "Em Cartas Chilenas, a voz de Critilo descreve, sob nomes fictícios, arbitrariedades de uma autoridade colonial. Qual é a função do disfarce ficcional?",
+    "alternativas": [
+      "Dar forma satírica à crítica das práticas de governo.",
+      "Eliminar da obra toda referência a relações de poder.",
+      "Criar um relato de viagem voltado para a descrição do relevo.",
+      "Converter a crítica em louvor à autoridade retratada."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O disfarce preserva a inteligibilidade dos abusos enquanto cria uma distância ficcional entre texto e referentes históricos. A carta satírica dramatiza a censura a práticas de governo."
+  },
+  {
+    "id": "romantismo-003",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Em Canção do Exílio, a voz poética compara com o lugar onde está uma terra lembrada por seus pássaros e palmeiras. Como funciona essa comparação?",
+    "alternativas": [
+      "A paisagem recupera os fatos de uma expedição.",
+      "A distância reorganiza a terra natal como imagem afetiva idealizada.",
+      "O texto verifica a distribuição das espécies descritas.",
+      "Os elementos naturais reduzem a importância da saudade."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A comparação é orientada pela saudade. Pássaros e palmeiras se tornam sinais de pertencimento e compõem uma imagem seletiva da terra natal, valorizada pela distância."
+  },
+  {
+    "id": "romantismo-004",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Em Senhora, Aurélia usa sua fortuna para estabelecer as condições do casamento com Seixas. Qual problema social ganha forma nesse arranjo?",
+    "alternativas": [
+      "A transformação de toda união em obrigação religiosa.",
+      "A perda do prestígio social de quem vive no campo.",
+      "O peso das transações econômicas nas relações afetivas e matrimoniais.",
+      "A ausência de dinheiro nas decisões da elite."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O pacto matrimonial torna visível o cálculo econômico presente no mercado de casamentos. Ao dar iniciativa a Aurélia, o romance dramatiza como dinheiro, poder e afeto se cruzam na sociedade urbana."
+  },
+  {
+    "id": "romantismo-005",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Em I-Juca-Pirama, o guerreiro capturado invoca o dever de amparar o pai cego. O que esse motivo acrescenta ao conflito?",
+    "alternativas": [
+      "Coloca em tensão a responsabilidade filial e o código público de honra.",
+      "Resolve a divergência entre os grupos antes de qualquer confronto.",
+      "Transfere a decisão do guerreiro para uma autoridade colonial.",
+      "Explica a captura como consequência de uma traição familiar."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "O prisioneiro quer sobreviver para cuidar do pai, mas esse pedido pode ser interpretado como covardia. O poema constrói a tensão ao tornar inteligíveis duas exigências morais concorrentes."
+  },
+  {
+    "id": "romantismo-006",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Em um poema ultrarromântico, o quarto vazio ganha luminosidade e harmonia quando sonhado pelo sujeito, e volta a ser opressivo ao despertar. Que função tem o sonho?",
+    "alternativas": [
+      "Criar um refúgio imaginário que intensifica o contraste com a experiência vivida.",
+      "Conferir ao espaço a precisão de um inventário doméstico.",
+      "Propor um modelo de progresso social para o espaço urbano.",
+      "Tratar a solidão como dado observável sem participação do sujeito."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A alternância faz o espaço variar conforme o estado afetivo do eu lírico. O sonho cria uma possibilidade desejada e o despertar expõe a distância em relação a ela."
+  },
+  {
+    "id": "romantismo-007",
+    "movimentoId": "romantismo",
+    "movimento": "Romantismo",
+    "enunciado": "Num poema abolicionista, a voz poética alterna cenas de violência com interpelações à audiência. O que as interpelações acrescentam à denúncia?",
+    "alternativas": [
+      "Limitam a atenção à sonoridade sem efeito sobre o argumento.",
+      "Convocam os ouvintes a se posicionar diante da violência representada.",
+      "Mudam o gênero do texto para um diário privado.",
+      "Transferem toda a responsabilidade pelos fatos ao narrador."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A mudança de descrição para apelo coloca o público dentro da situação de fala. É um procedimento da poesia social oralizada, que procura transformar a comoção em tomada de posição."
+  },
+  {
+    "id": "realismo-002",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em Memórias Póstumas de Brás Cubas, o narrador interrompe a história para comentar o próprio livro e a paciência de quem lê. Que efeito têm essas interrupções?",
+    "alternativas": [
+      "Garantem que os episódios sejam narrados sem julgamentos.",
+      "Organizam a trama como uma investigação policial.",
+      "Expõem o controle do narrador sobre a narrativa e desafiam o leitor.",
+      "Suprimem qualquer participação da voz narrativa."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "Os comentários tornam visível que a história está sendo montada por uma voz interessada. Ao provocar quem lê, Brás Cubas também põe em questão a confiança depositada no narrador."
+  },
+  {
+    "id": "realismo-003",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em Quincas Borba, Rubião é acolhido por conhecidos depois de enriquecer. Conforme perde sua fortuna, perde também parte dessa convivência. O que a trajetória permite observar?",
+    "alternativas": [
+      "A fragilidade de vínculos sociais sustentados pela expectativa de vantagem.",
+      "A consolidação da amizade à medida que os recursos diminuem.",
+      "O efeito regenerador da riqueza sobre todas as personagens.",
+      "A ideia de que a posição de classe depende apenas da disposição individual."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A mudança no tratamento acompanha a perda das vantagens que Rubião oferecia. A narrativa usa sua trajetória para expor interesses encobertos por sinais exteriores de afeto."
+  },
+  {
+    "id": "realismo-004",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em O Alienista, critérios de internação mudam conforme Simão Bacamarte reformula suas teorias. Qual é o alvo da ironia?",
+    "alternativas": [
+      "A autoridade que transforma hipóteses mutáveis em poder indiscriminado.",
+      "A obrigação de o cientista nunca rever suas hipóteses.",
+      "A ausência de influência da ciência sobre as instituições.",
+      "A recusa absoluta da população em aceitar explicações médicas."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A revisão dos critérios amplia ou inverte quem pode ser classificado como louco. A ironia incide sobre um poder institucional que aplica teorias instáveis à vida de toda uma comunidade."
+  },
+  {
+    "id": "realismo-005",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em um conto machadiano, um gesto apresentado como generoso é acompanhado de indícios de que o benfeitor espera publicidade. Qual leitura os indícios sustentam?",
+    "alternativas": [
+      "A ação é explicada apenas pelas necessidades de quem recebe ajuda.",
+      "Motivações de reconhecimento podem coexistir com a aparência de altruísmo.",
+      "A publicidade torna o gesto automaticamente ilegal.",
+      "O narrador confirma a sinceridade integral de todas as personagens."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A justaposição convida a examinar motivos que a personagem talvez não declare. O gesto pode ter efeito benéfico e, ao mesmo tempo, funcionar como investimento em prestígio."
+  },
+  {
+    "id": "realismo-006",
+    "movimentoId": "realismo",
+    "movimento": "Realismo",
+    "enunciado": "Em O Ateneu, Sérgio adulto rememora a experiência de internato vivida na infância. Que cuidado a estrutura narrativa demanda?",
+    "alternativas": [
+      "Aceitar as descrições como inventário sem perspectiva.",
+      "Identificar a visão do menino como única camada do relato.",
+      "Distinguir a experiência passada da interpretação retrospectiva.",
+      "Supor que as recordações reproduzem literalmente todas as falas."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O aluno vive os acontecimentos, enquanto o adulto os seleciona e interpreta ao narrar. A distância temporal permite elaborar criticamente o internato e colore a representação das personagens."
+  },
+  {
+    "id": "naturalismo-002",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Em O Cortiço, o trabalho de várias personagens e os negócios de João Romão transformam o espaço em fonte de lucro. O que essa dinâmica permite interpretar?",
+    "alternativas": [
+      "A ligação entre exploração do trabalho, moradia e acumulação econômica.",
+      "A independência entre os ganhos do proprietário e a vida dos moradores.",
+      "A ausência de conflitos materiais na habitação coletiva.",
+      "A prosperidade como dádiva produzida pela paisagem."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "O enriquecimento se relaciona ao controle de recursos e à exploração do trabalho. A descrição da moradia torna visíveis relações econômicas que atravessam a conduta das personagens."
+  },
+  {
+    "id": "naturalismo-003",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Um romance naturalista compara a agitação de um grupo ao movimento de um formigueiro. Que efeito se produz quando a descrição adota esse recurso?",
+    "alternativas": [
+      "Enfatiza o comportamento coletivo por meio de uma comparação animalizante.",
+      "Atribui a cada personagem um retrato espiritual singular.",
+      "Transforma o espaço do romance em ambiente lendário.",
+      "Afirma que os moradores observam cientificamente o narrador."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A comparação aproxima a multidão de um organismo coletivo e reduz a relevância de intenções individuais naquele momento. O procedimento revela também o olhar hierarquizante que pode acompanhar a descrição."
+  },
+  {
+    "id": "naturalismo-004",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Em um romance oitocentista, o narrador trata a hereditariedade e o ambiente como causas de certos comportamentos. Como ler essa explicação historicamente?",
+    "alternativas": [
+      "Como expressão de um ponto de vista partidário das teorias medievais.",
+      "Como incorporação literária de modelos deterministas então em circulação.",
+      "Como comprovação, pela ficção, da ciência atual sobre a conduta.",
+      "Como escolha restrita à indicação cronológica dos acontecimentos."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A ficção naturalista incorpora vocabulário e hipóteses de seu tempo para organizar o enredo. Reconhecer essa operação permite analisar a forma narrativa e os preconceitos que tais teorias podiam naturalizar."
+  },
+  {
+    "id": "naturalismo-005",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Em Bom-Crioulo, o ambiente da Marinha é marcado pela disciplina e pelos castigos corporais. Que leitura relaciona esse espaço à construção do protagonista?",
+    "alternativas": [
+      "O espaço militar garante a liberdade de todas as personagens.",
+      "O navio serve apenas para dar à história um cenário exótico.",
+      "A instituição enquadra a experiência do protagonista por meio da vigilância e da punição.",
+      "Os castigos funcionam como simples marcas do calendário narrativo."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A disciplina a bordo interfere na vida dos marinheiros e estabelece limites para suas ações. O romance torna visível como a experiência individual se desenvolve sob coerção institucional."
+  },
+  {
+    "id": "naturalismo-006",
+    "movimentoId": "naturalismo",
+    "movimento": "Naturalismo",
+    "enunciado": "Em O Mulato, de Aluísio Azevedo, a trajetória de Raimundo expõe as barreiras raciais de uma sociedade que valoriza a reputação familiar. Que mecanismo está em jogo?",
+    "alternativas": [
+      "A reprodução social do preconceito por meio de critérios de pertencimento.",
+      "A concessão de reconhecimento público independentemente da origem.",
+      "A substituição do casamento por um debate sobre técnica literária.",
+      "A dissolução dos conflitos em razão da instrução do protagonista."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A formação de Raimundo não elimina a discriminação. A rejeição revela que o pertencimento é regulado socialmente por preconceitos ligados à ascendência."
+  },
+  {
+    "id": "parnasianismo-001",
+    "movimentoId": "parnasianismo",
+    "movimento": "Parnasianismo",
+    "enunciado": "Um poema descreve a curvatura, a cor e os relevos de um vaso, detendo-se na composição de sua superfície. Que aspecto aproxima o procedimento da poesia parnasiana?",
+    "alternativas": [
+      "A transposição do olhar sobre um objeto em construção verbal minuciosa.",
+      "A livre associação de imagens para sugerir estados místicos.",
+      "A exposição direta de um programa político.",
+      "O relato confessional que dispensa o tratamento da forma."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A atenção aos contornos do vaso transforma a descrição em trabalho de composição. A precisão visual destaca tanto o objeto quanto a técnica com que o poema o apresenta."
+  },
+  {
+    "id": "parnasianismo-002",
+    "movimentoId": "parnasianismo",
+    "movimento": "Parnasianismo",
+    "enunciado": "Em um texto sobre escrita, o poeta é comparado ao ourives que lima, encaixa e pule uma peça. Que concepção de poesia a analogia propõe?",
+    "alternativas": [
+      "Transcrição de emoções sem seleção vocabular.",
+      "Elaboração paciente, com revisão e domínio técnico.",
+      "Produção imediata governada pelo impulso.",
+      "Reprodução neutra de um objeto sem intervenção do artista."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "Os verbos indicam ações graduais sobre a matéria. A comparação trata a palavra como material que ganha acabamento por meio da escolha, da combinação e do ajuste."
+  },
+  {
+    "id": "parnasianismo-003",
+    "movimentoId": "parnasianismo",
+    "movimento": "Parnasianismo",
+    "enunciado": "Um poema mantém regularidade métrica, mas apresenta uma figura marcada pelo sofrimento. Que conclusão evita uma leitura simplificadora do Parnasianismo?",
+    "alternativas": [
+      "A métrica regular permite classificar qualquer texto como parnasiano.",
+      "A emoção anula o efeito produzido pela estrutura.",
+      "A disciplina formal pode organizar a expressão de uma experiência afetiva.",
+      "A presença de sofrimento impede a associação ao Parnasianismo."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O rigor compositivo é um modo de construir o poema. Imagens, metro e rimas podem elaborar o sofrimento e dar-lhe forma perceptível, como ocorre em parte da produção parnasiana."
+  },
+  {
+    "id": "parnasianismo-004",
+    "movimentoId": "parnasianismo",
+    "movimento": "Parnasianismo",
+    "enunciado": "Em As Pombas, de Raimundo Correia, aves retornam aos pombais, enquanto sonhos da juventude deixam de voltar. Que operação constrói a reflexão?",
+    "alternativas": [
+      "O contraste entre o ciclo observável das aves e a irreversibilidade da experiência humana.",
+      "A identificação literal dos sonhos com o instinto migratório das aves.",
+      "A demonstração de que a juventude sempre retorna na velhice.",
+      "A descrição das aves como registro técnico autônomo."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "O retorno das pombas estabelece um padrão que o destino dos sonhos contraria. A cena externa prepara a comparação e torna perceptível, por contraste, a ideia de perda."
+  },
+  {
+    "id": "parnasianismo-005",
+    "movimentoId": "parnasianismo",
+    "movimento": "Parnasianismo",
+    "enunciado": "Um soneto situa uma cena em um templo antigo e concentra a atenção no equilíbrio de suas linhas arquitetônicas. Que papel a referência clássica pode exercer num poema parnasiano?",
+    "alternativas": [
+      "Fornecer um repertório visual coerente com a busca de proporção e acabamento.",
+      "Estabelecer uma data comprovável para a composição.",
+      "Desviar a leitura para a reconstituição histórica da religião antiga.",
+      "Justificar o abandono da medida dos versos."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A arquitetura evoca simetria e proporção, valores que podem ecoar no trabalho formal do poema. A referência antiga participa da construção estética da cena."
+  },
+  {
+    "id": "simbolismo-001",
+    "movimentoId": "simbolismo",
+    "movimento": "Simbolismo",
+    "enunciado": "No verso autoral “O sino espalha um azul sonolento”, que procedimento produz o efeito de sugestão?",
+    "alternativas": [
+      "A comparação explícita entre dois instrumentos musicais.",
+      "A fusão entre percepção auditiva, imagem visual e estado subjetivo.",
+      "O emprego de um termo técnico com sentido literal.",
+      "A enumeração de etapas sucessivas de um acontecimento."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "O som recebe uma cor, e a cor ganha uma qualidade ligada ao estado do sujeito. A sinestesia aproxima sensações distintas e sugere uma atmosfera que o verso deixa aberta à interpretação."
+  },
+  {
+    "id": "simbolismo-002",
+    "movimentoId": "simbolismo",
+    "movimento": "Simbolismo",
+    "enunciado": "Em um poema associado ao Simbolismo, a repetição de consoantes fricativas acompanha imagens de névoa que se espalha. Como ler essa repetição?",
+    "alternativas": [
+      "Como regra que garante a classificação por si só.",
+      "Como índice da quantidade de personagens em cena.",
+      "Como recurso sonoro que participa da construção da atmosfera.",
+      "Como erro de composição a ser eliminado."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O atrito recorrente dos sons pode reforçar a impressão de continuidade e de dispersão. Seu efeito depende da relação com as imagens do poema."
+  },
+  {
+    "id": "simbolismo-003",
+    "movimentoId": "simbolismo",
+    "movimento": "Simbolismo",
+    "enunciado": "Em Ismália, de Alphonsus de Guimaraens, a lua aparece no alto e refletida no mar. O desejo da personagem se dirige às duas imagens. Que efeito produz essa disposição espacial?",
+    "alternativas": [
+      "Figura uma aspiração dividida entre direções opostas.",
+      "Transforma o poema em uma explicação sobre as marés.",
+      "Resolve a inquietação da personagem por meio de uma escolha prática.",
+      "Associa as luas a dois momentos documentados da vida do autor."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "Céu e mar apresentam imagens semelhantes em direções contrárias. O desdobramento espacial dá forma à divisão do desejo e prepara a separação final entre corpo e alma."
+  },
+  {
+    "id": "simbolismo-004",
+    "movimentoId": "simbolismo",
+    "movimento": "Simbolismo",
+    "enunciado": "Em um poema, brancura, névoa e perfume reaparecem sem que uma situação concreta explique a ligação entre eles. O que a recorrência pode criar?",
+    "alternativas": [
+      "Uma rede de associações que sugere uma experiência além do referente imediato.",
+      "Um código de equivalências fixas para cada palavra.",
+      "Uma sequência de dados destinada a provar uma hipótese.",
+      "Uma descrição objetiva da composição química do ambiente."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O sentido se forma pela aproximação entre imagens de diferentes ordens. A recorrência sustenta a unidade do texto mesmo quando ele evita explicar de modo direto o que cada imagem significa."
+  },
+  {
+    "id": "simbolismo-005",
+    "movimentoId": "simbolismo",
+    "movimento": "Simbolismo",
+    "enunciado": "Um poema de feição simbolista adota a forma de soneto e explora ecos sonoros e imagens vagas. Como relacionar suas escolhas?",
+    "alternativas": [
+      "A musicalidade exige do poeta abandonar a métrica.",
+      "O molde regular pode abrigar uma linguagem de sugestão sensorial.",
+      "A regularidade do soneto elimina toda ambiguidade.",
+      "A forma fixa torna irrelevante a leitura das imagens."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A estrutura delimita o desenvolvimento do poema, enquanto os ecos e as imagens abrem associações. O Simbolismo pode explorar essa tensão mesmo dentro de formas herdadas."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-002",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Em Triste Fim de Policarpo Quaresma, o protagonista propõe a oficialização do tupi e recebe uma reação de escárnio. Que contraste sustenta a passagem?",
+    "alternativas": [
+      "A oposição entre um poeta rural e as técnicas agrícolas do governo.",
+      "A superioridade prática de todos os projetos do protagonista.",
+      "O choque entre um ideal de autenticidade nacional e a resposta das instituições.",
+      "A concordância entre nacionalismo idealista e prática administrativa."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "Quaresma tenta converter seu ideal de nacionalidade em medida oficial. A reação pública revela a distância entre a pátria imaginada pelo personagem e a sociedade em que ele age."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-003",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Em Os Sertões, a narração militar de Canudos é precedida por seções dedicadas ao território e à população. O que essa estrutura propõe?",
+    "alternativas": [
+      "Interpretar os combates em relação ao ambiente e à formação social.",
+      "Ler a campanha como lista independente de decisões de comando.",
+      "Substituir os episódios da guerra por uma descrição exclusivamente geológica.",
+      "Apresentar a cronologia dos combates antes de formular suas causas."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A organização da obra faz o leitor passar de condições geográficas e sociais à luta. Os combates são tratados como parte de uma realidade mais ampla do que a estratégia militar."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-004",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Em um romance de Lima Barreto, personagens que vivem nos subúrbios observam os mecanismos de prestígio da capital republicana. O que essa perspectiva permite?",
+    "alternativas": [
+      "Investigar como a posição social condiciona o acesso a oportunidades.",
+      "Apresentar a modernização como experiência idêntica para todos.",
+      "Reduzir o subúrbio a uma paisagem sem relevância narrativa.",
+      "Explicar as desigualdades somente pelo clima urbano."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A mudança de perspectiva mostra a cidade pelo ponto de vista de quem tem acesso desigual a seus centros de poder. O espaço urbano passa a revelar barreiras de classe e reconhecimento."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-005",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Um poema de Augusto dos Anjos insere palavras ligadas à decomposição orgânica em versos de forma regular. Qual é o efeito desse encontro?",
+    "alternativas": [
+      "Excluir do texto qualquer reflexão sobre mortalidade.",
+      "Tensionar convenções poéticas ao introduzir matéria corporal e vocabulário científico.",
+      "Apresentar o poema como verbete de um manual escolar.",
+      "Explicar a decomposição como uma celebração pastoril."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A presença de termos pouco usuais na tradição lírica altera as expectativas criadas pela forma regular. O corpo e sua decomposição se tornam matéria de inquietação poética."
+  },
+  {
+    "id": "pr%C3%A9-modernismo-006",
+    "movimentoId": "pr%C3%A9-modernismo",
+    "movimento": "Pré-Modernismo",
+    "enunciado": "Uma antologia reúne a narrativa híbrida de Euclides da Cunha, a crítica urbana de Lima Barreto e a poesia de Augusto dos Anjos. Por que o rótulo Pré-Modernismo exige cautela?",
+    "alternativas": [
+      "Porque nenhuma das obras foi publicada antes da Semana de 1922.",
+      "Porque o termo designa somente trabalhos sobre Canudos.",
+      "Porque reúne retrospectivamente projetos literários diversos.",
+      "Porque todas as obras seguem o mesmo manifesto."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O termo organiza um recorte histórico da produção anterior ao marco modernista. As obras têm modos distintos de tratar linguagem e sociedade, sem configurar uma escola de programa comum."
+  },
+  {
+    "id": "modernismo-003",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Um manifesto modernista toma a antropofagia como imagem para lidar com a cultura estrangeira. Que ação a metáfora propõe?",
+    "alternativas": [
+      "Assimilar referências externas e transformá-las em produção própria.",
+      "Copiar os modelos europeus para demonstrar fidelidade à origem.",
+      "Impedir a circulação de qualquer repertório estrangeiro.",
+      "Converter a literatura em descrição literal de um costume."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A metáfora sugere apropriação ativa: o que vem de fora é incorporado e reelaborado segundo novas necessidades. Isso desafia a oposição entre cópia passiva e isolamento cultural."
+  },
+  {
+    "id": "modernismo-004",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Em Pronominais, Oswald de Andrade põe em contraste a colocação pronominal escolar e o uso corrente em conversas brasileiras. Que aspecto da língua o poema evidencia?",
+    "alternativas": [
+      "A disputa de prestígio entre usos legitimados e práticas cotidianas.",
+      "A inexistência de regras nas variedades faladas.",
+      "A obrigação de substituir toda escrita por transcrições de conversas.",
+      "A equivalência entre preferência de registro e incapacidade de comunicação."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "O contraste mostra que uma forma condenada pela norma tradicional pode funcionar de modo regular na fala cotidiana. Ao inseri-la no poema, Oswald questiona a hierarquia entre os registros."
+  },
+  {
+    "id": "modernismo-005",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Em Vidas Secas, um capítulo acompanha sensações e desejos da cachorra Baleia. Qual é o efeito dessa escolha de focalização?",
+    "alternativas": [
+      "Oferecer uma explicação científica para todos os acontecimentos.",
+      "Ampliar o acesso à experiência da família por uma perspectiva pouco habitual.",
+      "Transformar Baleia na narradora autobiográfica do romance.",
+      "Apresentar os retirantes exclusivamente pelo julgamento das autoridades."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "O narrador aproxima o leitor do mundo sensorial de Baleia. A focalização amplia o campo da experiência narrada e permite perceber vulnerabilidade e afeto por uma perspectiva pouco usual."
+  },
+  {
+    "id": "modernismo-006",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Em um conto de Clarice Lispector, uma cena banal de rua altera a percepção que a protagonista tem de sua rotina. Que função narrativa pode ter essa ruptura?",
+    "alternativas": [
+      "Transformar o conto em crítica exclusiva do transporte urbano.",
+      "Dar prioridade à velocidade da ação sobre a percepção.",
+      "Converter um acontecimento exterior em ocasião de deslocamento interior.",
+      "Resolver por coincidência todos os conflitos da personagem."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "O episódio cotidiano desencadeia uma alteração subjetiva que modifica a forma de perceber o familiar. A importância narrativa está no efeito da cena sobre a personagem."
+  },
+  {
+    "id": "modernismo-007",
+    "movimentoId": "modernismo",
+    "movimento": "Modernismo",
+    "enunciado": "Em Grande Sertão: Veredas, Riobaldo conta sua vida a um interlocutor cujas respostas quase nunca aparecem diretamente. Como essa situação molda o relato?",
+    "alternativas": [
+      "Faz a narração incorporar perguntas, hesitações e retomadas dirigidas ao outro.",
+      "Garante a alternância regular de narradores em capítulos sucessivos.",
+      "Impede que o narrador revise sua interpretação dos fatos.",
+      "Converte a narrativa em relatório geográfico impessoal."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A presença do ouvinte aparece nas interpelações e nos ajustes do discurso de Riobaldo. O texto conserva, assim, a dinâmica de uma conversa mesmo concentrando a palavra no narrador."
+  },
+  {
+    "id": "contempor%C3%A2neo-001",
+    "movimentoId": "contempor%C3%A2neo",
+    "movimento": "Contemporâneo",
+    "enunciado": "Em Quarto de Despejo, Carolina Maria de Jesus registra compras, trabalho, fome e observações sobre a cidade. Que efeito tem a organização em entradas datadas?",
+    "alternativas": [
+      "Mostra como a repetição da escassez atravessa a experiência cotidiana.",
+      "Restringe a narrativa à descrição física das ruas.",
+      "Apresenta cada dia como episódio sem relação com os anteriores.",
+      "Subordina a escrita ao ponto de vista de um observador externo."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A forma diarística permite acompanhar a recorrência de privações e o modo como a narradora as interpreta. O registro do cotidiano torna legíveis aspectos coletivos da desigualdade a partir de uma experiência situada."
+  },
+  {
+    "id": "contempor%C3%A2neo-002",
+    "movimentoId": "contempor%C3%A2neo",
+    "movimento": "Contemporâneo",
+    "enunciado": "Em uma narrativa, a protagonista recompõe a vida da avó a partir de lembranças suas e de histórias ouvidas da família. Que leitura se aproxima da noção de escrevivência de Conceição Evaristo?",
+    "alternativas": [
+      "A literatura exige que apenas documentos oficiais confirmem a memória.",
+      "A escrita reelabora experiências vividas e compartilhadas articulando o individual ao coletivo.",
+      "A escrita transcreve toda lembrança sem escolha ou elaboração.",
+      "A autoria se dissolve sempre que uma narrativa recupera a voz de outra pessoa."
+    ],
+    "corretaIndex": 2,
+    "explicacao": "A composição literária transforma lembranças e experiências em matéria de linguagem. Ao aproximar gerações, a narrativa permite pensar vivências individuais em relação a histórias coletivas."
+  },
+  {
+    "id": "contempor%C3%A2neo-003",
+    "movimentoId": "contempor%C3%A2neo",
+    "movimento": "Contemporâneo",
+    "enunciado": "Num romance sobre migração, os capítulos alternam a visão de quem partiu e a de quem ficou. As duas personagens atribuem sentidos diferentes à mesma despedida. Que efeito a estrutura produz?",
+    "alternativas": [
+      "Assegura que as personagens tenham vivido a partida da mesma maneira.",
+      "Transforma a despedida numa sequência sem conflito.",
+      "Constrói o acontecimento pela coexistência de perspectivas divergentes.",
+      "Identifica automaticamente a versão mais antiga como verdadeira."
+    ],
+    "corretaIndex": 3,
+    "explicacao": "A alternância impede que uma só interpretação esgote a despedida. A divergência mostra como a posição de cada personagem condiciona o sentido atribuído ao evento."
+  },
+  {
+    "id": "contempor%C3%A2neo-004",
+    "movimentoId": "contempor%C3%A2neo",
+    "movimento": "Contemporâneo",
+    "enunciado": "Um poema de slam volta a uma mesma pergunta depois de descrever diferentes cenas de discriminação. Numa apresentação pública, que função a retomada pode cumprir?",
+    "alternativas": [
+      "Articular as cenas e renovar a interpelação ao público.",
+      "Cancelar a relação entre os episódios narrados.",
+      "Servir apenas para indicar o fim de cada cena em silêncio.",
+      "Demonstrar adesão obrigatória a um esquema de versos impressos."
+    ],
+    "corretaIndex": 0,
+    "explicacao": "A repetição liga episódios distintos, produz ritmo na performance e recoloca o público diante da pergunta. Voz e composição atuam conjuntamente na construção do argumento."
+  },
+  {
+    "id": "contempor%C3%A2neo-005",
+    "movimentoId": "contempor%C3%A2neo",
+    "movimento": "Contemporâneo",
+    "enunciado": "Um romance intercala depoimentos, documentos e trechos declaradamente imaginados sobre um acontecimento suprimido de uma história oficial. O que a montagem permite investigar?",
+    "alternativas": [
+      "As lacunas do arquivo e os modos pelos quais a ficção pode interrogá-las.",
+      "A equivalência automática entre documento e invenção.",
+      "A eliminação de qualquer compromisso com o contexto histórico.",
+      "A necessidade de eleger um único gênero para tratar da memória."
+    ],
+    "corretaIndex": 1,
+    "explicacao": "A montagem põe em contato materiais com estatutos distintos e faz aparecer o que cada um consegue dizer. Os trechos inventados podem elaborar perguntas sobre silêncios do arquivo sem adquirir, por isso, valor documental."
+  }
+]

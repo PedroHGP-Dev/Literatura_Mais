@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/services.dart';
 
+import '../../domain/models/movimento_literario.dart';
 import '../../domain/models/obra.dart';
 import '../services/firestore_catalogo_service.dart';
 
@@ -14,6 +15,21 @@ class CatalogoRepository {
 
   final FirestoreCatalogoService? _remoto;
   final AssetBundle _assets;
+
+  Future<List<MovimentoLiterario>> listarMovimentos() async {
+    final conteudo = await _assets.loadString('assets/data/movimentos.json');
+    final registros = jsonDecode(conteudo) as List<dynamic>;
+    return registros
+        .map(
+          (registro) =>
+              MovimentoLiterario.fromJson(registro as Map<String, dynamic>),
+        )
+        .toList()
+      ..sort((a, b) {
+        final ordem = a.ordem.compareTo(b.ordem);
+        return ordem == 0 ? a.nome.compareTo(b.nome) : ordem;
+      });
+  }
 
   Future<List<Obra>> listarObras() async {
     final remoto = _remoto;

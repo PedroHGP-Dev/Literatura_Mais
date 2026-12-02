@@ -4,167 +4,755 @@
         "autor": "Gil Vicente",
         "seculo": "SEC. XVI",
         "movimento": "Humanismo",
-        "resumo": "Peça teatral que apresenta personagens de diferentes classes sociais sendo julgados após a morte, criticando os vícios e a hipocrisia da sociedade."
+        "resumo": "Peça teatral que apresenta personagens de diferentes classes sociais sendo julgados após a morte, criticando os vícios e a hipocrisia da sociedade.",
+        "focoNarrativo": "Teatro em diálogo, com rubricas cênicas.",
+        "personagensPrincipais": [
+            {
+                "nome": "Diabo",
+                "papel": "Conduz a barca do Inferno e expõe os vícios dos mortos."
+            },
+            {
+                "nome": "Anjo",
+                "papel": "Julga quem pode embarcar rumo à salvação."
+            },
+            {
+                "nome": "Fidalgo",
+                "papel": "Confia no prestígio social para escapar da condenação."
+            },
+            {
+                "nome": "Joane, o Parvo",
+                "papel": "É acolhido pelo Anjo por sua simplicidade e falta de malícia."
+            }
+        ],
+        "temasCentrais": [
+            "Sátira social",
+            "Alegoria do julgamento",
+            "Hipocrisia religiosa",
+            "Tipos sociais"
+        ],
+        "dicaProva": "Em um trecho do julgamento, relacione as falas e os objetos de cena ao grupo social satirizado. A cadeira do Fidalgo, por exemplo, materializa o apego a privilégios que de nada valem diante do julgamento."
     },
     {
         "titulo": "O Sermão de Santo Antônio aos Peixes",
         "autor": "Padre Antônio Vieira",
         "seculo": "SEC. XVII",
         "movimento": "Barroco",
-        "resumo": "Utiliza os peixes como metáfora para criticar os comportamentos humanos, denunciando injustiças, vaidade e exploração."
+        "resumo": "Utiliza os peixes como metáfora para criticar os comportamentos humanos, denunciando injustiças, vaidade e exploração.",
+        "focoNarrativo": "Voz do pregador, com interpelação direta aos peixes.",
+        "personagensPrincipais": [
+            {
+                "nome": "Pregador",
+                "papel": "Dirige aos peixes uma crítica destinada à sociedade colonial."
+            },
+            {
+                "nome": "Santo Antônio",
+                "papel": "Serve de modelo de pregação e virtude."
+            },
+            {
+                "nome": "Polvo",
+                "papel": "Figura alegórica da dissimulação e da traição."
+            },
+            {
+                "nome": "Rêmora",
+                "papel": "Peixe cujo poder de deter a nau ilustra a força da palavra do santo."
+            }
+        ],
+        "temasCentrais": [
+            "Alegoria",
+            "Conceptismo",
+            "Crítica colonial",
+            "Retórica religiosa"
+        ],
+        "dicaProva": "Procure a relação entre a característica de cada peixe e a conduta humana que ela representa. Na imagem dos peixes grandes devorando os pequenos, associe a alegoria à denúncia da exploração dos mais fracos."
     },
     {
         "titulo": "História do Futuro",
         "autor": "Padre Antônio Vieira",
         "seculo": "SEC. XVII",
         "movimento": "Barroco",
-        "resumo": "Obra em que Vieira apresenta suas interpretações religiosas e proféticas sobre o futuro de Portugal e do mundo, utilizando argumentos teológicos."
+        "resumo": "Obra em que Vieira apresenta suas interpretações religiosas e proféticas sobre o futuro de Portugal e do mundo, utilizando argumentos teológicos.",
+        "focoNarrativo": "Voz autoral argumentativa, apoiada na interpretação de profecias.",
+        "personagensPrincipais": [
+            {
+                "nome": "Padre Antônio Vieira",
+                "papel": "Organiza a argumentação em favor do Quinto Império."
+            },
+            {
+                "nome": "Daniel",
+                "papel": "Interpreta o sonho utilizado como fundamento profético."
+            },
+            {
+                "nome": "Nabucodonosor",
+                "papel": "Rei bíblico cujo sonho fornece a imagem dos impérios sucessivos."
+            }
+        ],
+        "temasCentrais": [
+            "Quinto Império",
+            "Providencialismo",
+            "Conceptismo",
+            "Exegese bíblica"
+        ],
+        "dicaProva": "Em questões de interpretação, observe como Vieira transforma passagens bíblicas em argumentos sobre o destino de Portugal. A cadeia de raciocínios e a autoridade das Escrituras ajudam a reconhecer a argumentação conceptista."
     },
     {
         "titulo": "Marília de Dirceu",
         "autor": "Tomás Antônio Gonzaga",
         "seculo": "SEC. XVIII",
         "movimento": "Arcadismo",
-        "resumo": "Obra poética que retrata o amor idealizado entre Dirceu e Marília, valorizando a simplicidade da vida campestre e os sentimentos amorosos."
+        "resumo": "Obra poética que retrata o amor idealizado entre Dirceu e Marília, valorizando a simplicidade da vida campestre e os sentimentos amorosos.",
+        "focoNarrativo": "Eu lírico em primeira pessoa, na voz do pastor Dirceu.",
+        "personagensPrincipais": [
+            {
+                "nome": "Dirceu",
+                "papel": "Pastor que expressa o amor pela amada e, nas liras do cárcere, a saudade."
+            },
+            {
+                "nome": "Marília",
+                "papel": "Amada idealizada a quem Dirceu dirige suas liras."
+            }
+        ],
+        "temasCentrais": [
+            "Bucolismo",
+            "Idealização amorosa",
+            "Carpe diem",
+            "Pseudônimo pastoril"
+        ],
+        "dicaProva": "Compare a paisagem e o ideal de vida simples das primeiras liras com a saudade e a instabilidade das liras do cárcere. As convenções pastoris ajudam a reconhecer o Arcadismo e a distinguir o eu lírico de uma leitura puramente biográfica."
     },
     {
         "titulo": "O Uraguai",
         "autor": "Basílio da Gama",
         "seculo": "SEC. XVIII",
         "movimento": "Arcadismo",
-        "resumo": "Poema épico que narra os conflitos entre portugueses, espanhóis e indígenas durante as disputas territoriais na região das Missões."
+        "resumo": "Poema épico que narra os conflitos entre portugueses, espanhóis e indígenas durante as disputas territoriais na região das Missões.",
+        "focoNarrativo": "Narrador épico predominantemente em terceira pessoa.",
+        "personagensPrincipais": [
+            {
+                "nome": "Gomes Freire de Andrade",
+                "papel": "Comanda a ação militar luso-espanhola."
+            },
+            {
+                "nome": "Cacambo",
+                "papel": "Líder indígena que resiste às tropas e é morto por ordem de Balda."
+            },
+            {
+                "nome": "Lindóia",
+                "papel": "Companheira de Cacambo que busca a morte para evitar um casamento imposto."
+            },
+            {
+                "nome": "Padre Balda",
+                "papel": "Jesuíta retratado como articulador de intrigas."
+            }
+        ],
+        "temasCentrais": [
+            "Guerra Guaranítica",
+            "Antijesuitismo",
+            "Representação indígena",
+            "Épica árcade"
+        ],
+        "dicaProva": "Observe a tensão entre a legitimação da campanha militar e a dignidade atribuída aos indígenas. Na morte de Lindóia, analise como as imagens da natureza intensificam o efeito trágico em um poema épico de versos brancos."
     },
     {
         "titulo": "A Moreninha",
         "autor": "Joaquim Manuel de Macedo",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Romance que conta a história de Augusto e Carolina, dois jovens que descobrem uma ligação amorosa iniciada na infância."
+        "resumo": "Romance que conta a história de Augusto e Carolina, dois jovens que descobrem uma ligação amorosa iniciada na infância.",
+        "focoNarrativo": "Terceira pessoa, com narrador onisciente.",
+        "personagensPrincipais": [
+            {
+                "nome": "Augusto",
+                "papel": "Estudante de medicina que reencontra um amor de infância."
+            },
+            {
+                "nome": "Carolina",
+                "papel": "A Moreninha, jovem da ilha ligada à promessa amorosa de Augusto."
+            },
+            {
+                "nome": "Filipe",
+                "papel": "Amigo de Augusto que o convida para a ilha e participa da aposta."
+            },
+            {
+                "nome": "Dona Ana",
+                "papel": "Avó de Carolina e anfitriã na ilha."
+            }
+        ],
+        "temasCentrais": [
+            "Romance urbano",
+            "Amor idealizado",
+            "Costumes da elite",
+            "Promessa amorosa"
+        ],
+        "dicaProva": "Relacione a aposta e a promessa de infância à construção do suspense e ao desfecho conciliador. A convivência na ilha, as conversas e os rituais de namoro ajudam a identificar o romance urbano romântico."
     },
     {
         "titulo": "Iracema",
         "autor": "José de Alencar",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Narra o amor entre a indígena Iracema e o português Martim, utilizando elementos da natureza e da cultura indígena para representar a formação do povo brasileiro."
+        "resumo": "Narra o amor entre a indígena Iracema e o português Martim, utilizando elementos da natureza e da cultura indígena para representar a formação do povo brasileiro.",
+        "focoNarrativo": "Terceira pessoa, com narrador onisciente e linguagem lírica.",
+        "personagensPrincipais": [
+            {
+                "nome": "Iracema",
+                "papel": "Jovem tabajara que se une ao português Martim."
+            },
+            {
+                "nome": "Martim",
+                "papel": "Colonizador português acolhido por Iracema."
+            },
+            {
+                "nome": "Poti",
+                "papel": "Guerreiro pitiguara e aliado de Martim."
+            },
+            {
+                "nome": "Moacir",
+                "papel": "Filho de Iracema e Martim, associado à origem mítica do Ceará."
+            }
+        ],
+        "temasCentrais": [
+            "Indianismo",
+            "Mito de origem",
+            "Colonização",
+            "Natureza idealizada"
+        ],
+        "dicaProva": "Leia o nascimento de Moacir em conjunto com o destino de Iracema. A união figura uma origem nacional idealizada, enquanto o sofrimento da protagonista permite discutir as assimetrias da colonização."
     },
     {
         "titulo": "O Guarani",
         "autor": "José de Alencar",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Conta a história de Peri, um indígena que protege a família de Dom Antônio de Mariz e desenvolve uma relação de amor e lealdade com Cecília."
+        "resumo": "Conta a história de Peri, um indígena que protege a família de Dom Antônio de Mariz e desenvolve uma relação de amor e lealdade com Cecília.",
+        "focoNarrativo": "Terceira pessoa, com narrador onisciente.",
+        "personagensPrincipais": [
+            {
+                "nome": "Peri",
+                "papel": "Guerreiro goitacá que protege Cecília."
+            },
+            {
+                "nome": "Cecília",
+                "papel": "Filha de Dom Antônio e centro da devoção de Peri."
+            },
+            {
+                "nome": "Dom Antônio de Mariz",
+                "papel": "Fidalgo português que comanda a casa fortificada."
+            },
+            {
+                "nome": "Loredano",
+                "papel": "Aventureiro que conspira contra a família."
+            }
+        ],
+        "temasCentrais": [
+            "Indianismo",
+            "Herói romântico",
+            "Colonização",
+            "Natureza idealizada"
+        ],
+        "dicaProva": "Identifique, nas ações de Peri, as virtudes de coragem e lealdade moldadas pelo ideal do herói romântico. Observe como a natureza grandiosa e as cenas de aventura participam dessa idealização."
     },
     {
         "titulo": "Senhora",
         "autor": "José de Alencar",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Retrata o relacionamento entre Aurélia Camargo e Fernando Seixas, abordando o casamento por interesse e as relações entre amor, dinheiro e sociedade."
+        "resumo": "Retrata o relacionamento entre Aurélia Camargo e Fernando Seixas, abordando o casamento por interesse e as relações entre amor, dinheiro e sociedade.",
+        "focoNarrativo": "Terceira pessoa, com narrador onisciente.",
+        "personagensPrincipais": [
+            {
+                "nome": "Aurélia Camargo",
+                "papel": "Herdeira que usa a fortuna para acertar contas com o antigo noivo."
+            },
+            {
+                "nome": "Fernando Seixas",
+                "papel": "Aceita um casamento por dinheiro e tenta recuperar sua autonomia."
+            },
+            {
+                "nome": "Lemos",
+                "papel": "Tio e tutor de Aurélia que negocia o casamento."
+            }
+        ],
+        "temasCentrais": [
+            "Casamento por interesse",
+            "Mercantilização do afeto",
+            "Posição social",
+            "Romance urbano"
+        ],
+        "dicaProva": "Use os títulos das partes, Preço, Quitação, Posse e Resgate, como chave de leitura. O vocabulário comercial transforma o casamento em negociação e expõe a relação entre prestígio, dinheiro e afeto no romance urbano."
     },
     {
         "titulo": "Memórias de um Sargento de Milícias",
         "autor": "Manuel Antônio de Almeida",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Acompanha as aventuras de Leonardo, um jovem malandro que vive situações cômicas na sociedade carioca do período colonial."
+        "resumo": "Acompanha as aventuras de Leonardo, um jovem malandro que vive situações cômicas na sociedade carioca do período colonial.",
+        "focoNarrativo": "Terceira pessoa, com narrador intrusivo que comenta costumes e ações.",
+        "personagensPrincipais": [
+            {
+                "nome": "Leonardo",
+                "papel": "Filho de uma pisadela e de um beliscão, torna-se um jovem malandro."
+            },
+            {
+                "nome": "Major Vidigal",
+                "papel": "Autoridade policial que persegue e acaba favorecendo Leonardo."
+            },
+            {
+                "nome": "Luisinha",
+                "papel": "Interesse amoroso com quem Leonardo se casa."
+            },
+            {
+                "nome": "Compadre",
+                "papel": "Barbeiro e padrinho que cria Leonardo."
+            }
+        ],
+        "temasCentrais": [
+            "Malandragem",
+            "Ordem e desordem",
+            "Favorecimento",
+            "Costumes populares"
+        ],
+        "dicaProva": "Ao analisar uma ação de Leonardo, observe como ele transita entre a infração e a aceitação social graças a favores e arranjos. Relacione a ironia do narrador à construção do anti-herói e ao retrato de costumes."
     },
     {
         "titulo": "O Navio Negreiro",
         "autor": "Castro Alves",
         "seculo": "SEC. XIX",
         "movimento": "Romantismo",
-        "resumo": "Poema que denuncia a violência da escravidão e a crueldade do tráfico de pessoas africanas, tornando-se um dos principais símbolos da poesia abolicionista brasileira."
+        "resumo": "Poema que denuncia a violência da escravidão e a crueldade do tráfico de pessoas africanas, tornando-se um dos principais símbolos da poesia abolicionista brasileira.",
+        "focoNarrativo": "Voz lírica que alterna descrição, interpelação e denúncia.",
+        "personagensPrincipais": [
+            {
+                "nome": "Eu lírico",
+                "papel": "Conduz o olhar do leitor do mar ao horror do convés."
+            },
+            {
+                "nome": "Africanos escravizados",
+                "papel": "Grupo retratado como vítima do tráfico e da violência."
+            },
+            {
+                "nome": "Capitão",
+                "papel": "Figura de comando que ordena a continuidade do suplício."
+            }
+        ],
+        "temasCentrais": [
+            "Abolicionismo",
+            "Tráfico atlântico",
+            "Condoreirismo",
+            "Retórica de denúncia"
+        ],
+        "dicaProva": "Observe a passagem da contemplação do mar à cena de violência no convés. As apóstrofes, exclamações e imagens grandiosas dão força pública à denúncia, reforçada pela interpelação à bandeira brasileira."
     },
     {
         "titulo": "O Cortiço",
         "autor": "Aluísio Azevedo",
         "seculo": "SEC. XIX",
         "movimento": "Naturalismo",
-        "resumo": "Retrata o cotidiano e a degradação humana dos moradores de uma habitação coletiva no Rio de Janeiro, explorando a influência do ambiente e das condições sociais."
+        "resumo": "Retrata o cotidiano e a degradação humana dos moradores de uma habitação coletiva no Rio de Janeiro, explorando a influência do ambiente e das condições sociais.",
+        "focoNarrativo": "Terceira pessoa onisciente, com atenção ao cortiço como coletivo.",
+        "personagensPrincipais": [
+            {
+                "nome": "João Romão",
+                "papel": "Enriquece explorando o trabalho de Bertoleza e dos moradores."
+            },
+            {
+                "nome": "Bertoleza",
+                "papel": "Trabalhadora escravizada enganada sobre a própria alforria."
+            },
+            {
+                "nome": "Rita Baiana",
+                "papel": "Moradora cujo envolvimento com Jerônimo desencadeia conflitos."
+            },
+            {
+                "nome": "Jerônimo",
+                "papel": "Trabalhador português cuja trajetória muda após chegar ao cortiço."
+            }
+        ],
+        "temasCentrais": [
+            "Determinismo naturalista",
+            "Exploração do trabalho",
+            "Racismo",
+            "Habitação coletiva"
+        ],
+        "dicaProva": "Em excertos que personificam o cortiço ou animalizam seus moradores, relacione a linguagem à visão naturalista de meio e comportamento. Distinga a denúncia da exploração dos estereótipos raciais e sociais reproduzidos pelo narrador."
     },
     {
         "titulo": "Bom-Crioulo",
         "autor": "Adolfo Caminha",
         "seculo": "SEC. XIX",
         "movimento": "Naturalismo",
-        "resumo": "Narra a história de Amaro, um marinheiro negro que vive um relacionamento com Aleixo, abordando preconceitos, repressão social e conflitos humanos."
+        "resumo": "Narra a história de Amaro, um marinheiro negro que vive um relacionamento com Aleixo, abordando preconceitos, repressão social e conflitos humanos.",
+        "focoNarrativo": "Terceira pessoa, com narrador onisciente.",
+        "personagensPrincipais": [
+            {
+                "nome": "Amaro",
+                "papel": "Marinheiro negro, ex-escravizado, conhecido como Bom-Crioulo."
+            },
+            {
+                "nome": "Aleixo",
+                "papel": "Grumete por quem Amaro se apaixona."
+            },
+            {
+                "nome": "Carolina",
+                "papel": "Dona da pensão que acolhe o casal e depois se envolve com Aleixo."
+            }
+        ],
+        "temasCentrais": [
+            "Desejo entre homens",
+            "Racismo",
+            "Disciplina naval",
+            "Determinismo naturalista"
+        ],
+        "dicaProva": "Repare como as descrições do corpo e do desejo se cruzam com a hierarquia da Marinha e com a violência racial. Em uma questão sobre Naturalismo, analise a perspectiva histórica do narrador sobre sexualidade e raça."
     },
     {
         "titulo": "Dom Casmurro",
         "autor": "Machado de Assis",
         "seculo": "SEC. XIX",
         "movimento": "Realismo",
-        "resumo": "Bento Santiago relata sua vida e sua obsessão pela dúvida sobre uma possível infidelidade de Capitu com seu melhor amigo Escobar."
+        "resumo": "Bento Santiago relata sua vida e sua obsessão pela dúvida sobre uma possível infidelidade de Capitu com seu melhor amigo Escobar.",
+        "focoNarrativo": "Primeira pessoa, com narrador-protagonista retrospectivo e parcial.",
+        "personagensPrincipais": [
+            {
+                "nome": "Bento Santiago",
+                "papel": "Narra sua vida e interpreta os acontecimentos a partir do próprio ciúme."
+            },
+            {
+                "nome": "Capitu",
+                "papel": "Amiga de infância e esposa de Bento, cujo retrato depende da versão dele."
+            },
+            {
+                "nome": "Escobar",
+                "papel": "Amigo de Bento cuja proximidade alimenta a suspeita de traição."
+            },
+            {
+                "nome": "Ezequiel",
+                "papel": "Filho de Capitu e Bento, associado por ele a Escobar."
+            }
+        ],
+        "temasCentrais": [
+            "Narrador parcial",
+            "Ciúme",
+            "Ambiguidade",
+            "Patriarcado"
+        ],
+        "dicaProva": "Ao interpretar um indício de traição, identifique quem o apresenta e como tenta convencer o leitor. A questão central é o efeito da perspectiva de Bento sobre a ambiguidade do relato."
     },
     {
         "titulo": "Memórias Póstumas de Brás Cubas",
         "autor": "Machado de Assis",
         "seculo": "SEC. XIX",
         "movimento": "Realismo",
-        "resumo": "Narrado por um defunto autor, o livro ironiza a sociedade brasileira ao apresentar as memórias de um homem que reflete sobre sua vida sem grandes realizações."
+        "resumo": "Narrado por um defunto autor, o livro ironiza a sociedade brasileira ao apresentar as memórias de um homem que reflete sobre sua vida sem grandes realizações.",
+        "focoNarrativo": "Primeira pessoa, com um defunto-autor que comenta a escrita e interpela o leitor.",
+        "personagensPrincipais": [
+            {
+                "nome": "Brás Cubas",
+                "papel": "Narra após a morte e revê sua vida com ironia."
+            },
+            {
+                "nome": "Virgília",
+                "papel": "Vive um relacionamento extraconjugal com Brás."
+            },
+            {
+                "nome": "Quincas Borba",
+                "papel": "Amigo de Brás e formulador do Humanitismo."
+            },
+            {
+                "nome": "Prudêncio",
+                "papel": "Homem escravizado na infância de Brás que reaparece como liberto."
+            }
+        ],
+        "temasCentrais": [
+            "Ironia",
+            "Metalinguagem",
+            "Crítica à elite",
+            "Escravidão"
+        ],
+        "dicaProva": "Relacione as digressões e a conversa com o leitor à liberdade do defunto-autor. Em episódios como o de Prudêncio, observe como a ironia expõe a naturalização da violência e os privilégios da elite."
     },
     {
         "titulo": "O Ateneu",
         "autor": "Raul Pompeia",
         "seculo": "SEC. XIX",
         "movimento": "Realismo",
-        "resumo": "Relata as experiências de Sérgio em um internato, revelando relações de poder, hipocrisia e conflitos psicológicos no ambiente escolar."
+        "resumo": "Relata as experiências de Sérgio em um internato, revelando relações de poder, hipocrisia e conflitos psicológicos no ambiente escolar.",
+        "focoNarrativo": "Primeira pessoa retrospectiva, pela memória de Sérgio.",
+        "personagensPrincipais": [
+            {
+                "nome": "Sérgio",
+                "papel": "Relembra a experiência no internato e suas relações de poder."
+            },
+            {
+                "nome": "Aristarco",
+                "papel": "Diretor que projeta autoridade e faz da escola um negócio."
+            },
+            {
+                "nome": "Ema",
+                "papel": "Esposa de Aristarco e figura de acolhimento para Sérgio."
+            },
+            {
+                "nome": "Bento Alves",
+                "papel": "Colega que protege Sérgio e com quem ele estabelece um vínculo afetivo."
+            }
+        ],
+        "temasCentrais": [
+            "Internato",
+            "Autoritarismo",
+            "Memória",
+            "Crítica à elite"
+        ],
+        "dicaProva": "Ao ler descrições do colégio ou de Aristarco, ligue o exagero e a caricatura à visão retrospectiva de Sérgio. O internato concentra hierarquias, disputas e práticas de poder da sociedade."
     },
     {
         "titulo": "Os Sertões",
         "autor": "Euclides da Cunha",
         "seculo": "SEC. XX",
         "movimento": "Pré-Modernismo",
-        "resumo": "Analisa a Guerra de Canudos, apresentando as características geográficas, sociais e humanas do sertão brasileiro e denunciando as contradições da sociedade da época."
+        "resumo": "Analisa a Guerra de Canudos, apresentando as características geográficas, sociais e humanas do sertão brasileiro e denunciando as contradições da sociedade da época.",
+        "focoNarrativo": "Voz autoral de cronista e ensaísta, com relato histórico e intervenção interpretativa.",
+        "personagensPrincipais": [
+            {
+                "nome": "Antônio Conselheiro",
+                "papel": "Líder religioso da comunidade de Canudos."
+            },
+            {
+                "nome": "Sertanejos de Canudos",
+                "papel": "Coletividade que organiza a comunidade e resiste às expedições."
+            },
+            {
+                "nome": "Moreira César",
+                "papel": "Coronel que lidera a terceira expedição contra Canudos."
+            }
+        ],
+        "temasCentrais": [
+            "Guerra de Canudos",
+            "Determinismo",
+            "Violência republicana",
+            "Representação do sertão"
+        ],
+        "dicaProva": "Relacione o trecho às partes A Terra, O Homem e A Luta. Observe como o texto combina explicações deterministas próprias de seu tempo com a denúncia da violência cometida contra Canudos."
     },
     {
         "titulo": "Triste Fim de Policarpo Quaresma",
         "autor": "Lima Barreto",
         "seculo": "SEC. XX",
         "movimento": "Pré-Modernismo",
-        "resumo": "Conta a história de um funcionário público extremamente nacionalista que tenta transformar o Brasil, mas acaba enfrentando a burocracia e as contradições sociais."
+        "resumo": "Conta a história de um funcionário público extremamente nacionalista que tenta transformar o Brasil, mas acaba enfrentando a burocracia e as contradições sociais.",
+        "focoNarrativo": "Terceira pessoa onisciente, com distância irônica e acesso à perspectiva de Quaresma.",
+        "personagensPrincipais": [
+            {
+                "nome": "Policarpo Quaresma",
+                "papel": "Funcionário público que põe em prática sucessivos projetos patrióticos."
+            },
+            {
+                "nome": "Olga",
+                "papel": "Afilhada que percebe injustiças e tenta ajudar o padrinho."
+            },
+            {
+                "nome": "Ricardo Coração dos Outros",
+                "papel": "Violeiro ligado ao interesse do protagonista pela cultura popular."
+            },
+            {
+                "nome": "Floriano Peixoto",
+                "papel": "Presidente a quem Quaresma dirige suas propostas e denúncias."
+            }
+        ],
+        "temasCentrais": [
+            "Nacionalismo crítico",
+            "Burocracia",
+            "Autoritarismo",
+            "Questão agrária"
+        ],
+        "dicaProva": "Associe as iniciativas de Quaresma aos seus três campos de atuação, cultura, agricultura e política. O contraste entre o ideal patriótico e os obstáculos concretos sustenta a crítica à República."
     },
     {
         "titulo": "Urupês",
         "autor": "Monteiro Lobato",
         "seculo": "SEC. XX",
         "movimento": "Pré-Modernismo",
-        "resumo": "Coletânea de contos que retrata a vida rural brasileira e apresenta Jeca Tatu, personagem que simboliza as dificuldades enfrentadas pelo homem do campo."
+        "resumo": "Coletânea de contos que retrata a vida rural brasileira e apresenta Jeca Tatu, personagem que simboliza as dificuldades enfrentadas pelo homem do campo.",
+        "focoNarrativo": "Foco variável entre os contos e a voz argumentativa do texto-título.",
+        "personagensPrincipais": [
+            {
+                "nome": "Jeca Tatu",
+                "papel": "Tipo rural construído no texto-título como contraponto ao caboclo idealizado."
+            },
+            {
+                "nome": "Pingo d’Água",
+                "papel": "Jovem de A colcha de retalhos cuja vida é relembrada pelas peças de tecido costuradas pela avó."
+            }
+        ],
+        "temasCentrais": [
+            "Regionalismo",
+            "Estereótipo do caipira",
+            "Crítica à idealização romântica",
+            "Vida rural"
+        ],
+        "dicaProva": "Ao interpretar o retrato do Jeca Tatu, investigue como o sarcasmo combate a idealização do campo e produz um estereótipo do trabalhador rural. Em contos da coletânea, observe como a voz narrativa muda de um texto para outro."
     },
     {
         "titulo": "Amar, Verbo Intransitivo",
         "autor": "Mário de Andrade",
         "seculo": "SEC. XX",
         "movimento": "Modernismo",
-        "resumo": "Conta a história de uma professora alemã contratada para ensinar um jovem da elite paulistana sobre o amor, abordando costumes sociais e conflitos familiares."
+        "resumo": "Conta a história de uma professora alemã contratada para ensinar um jovem da elite paulistana sobre o amor, abordando costumes sociais e conflitos familiares.",
+        "focoNarrativo": "Terceira pessoa, com narrador intrusivo que comenta o próprio relato.",
+        "personagensPrincipais": [
+            {
+                "nome": "Elza, a Fräulein",
+                "papel": "Governanta alemã contratada para iniciar Carlos na vida amorosa."
+            },
+            {
+                "nome": "Carlos",
+                "papel": "Adolescente da família Sousa Costa a quem se destina a contratação."
+            },
+            {
+                "nome": "Felisberto Sousa Costa",
+                "papel": "Pai de Carlos, que negocia o trabalho de Elza."
+            },
+            {
+                "nome": "Dona Laura",
+                "papel": "Mãe de Carlos e integrante da elite doméstica retratada."
+            }
+        ],
+        "temasCentrais": [
+            "Moral burguesa",
+            "Educação sentimental",
+            "Mercantilização do afeto",
+            "Experimentação modernista"
+        ],
+        "dicaProva": "Analise a distância entre a moral que a família ostenta e o serviço que contrata. Os comentários e interrupções do narrador, junto da linguagem coloquial, mostram como a forma modernista participa da crítica."
     },
     {
         "titulo": "Macunaíma",
         "autor": "Mário de Andrade",
         "seculo": "SEC. XX",
         "movimento": "Modernismo",
-        "resumo": "Acompanha as aventuras de um herói sem caráter que percorre o Brasil, misturando mitos indígenas, folclore e críticas à identidade nacional."
+        "resumo": "Acompanha as aventuras de um herói sem caráter que percorre o Brasil, misturando mitos indígenas, folclore e críticas à identidade nacional.",
+        "focoNarrativo": "Predomínio da terceira pessoa, com moldura em primeira pessoa no epílogo.",
+        "personagensPrincipais": [
+            {
+                "nome": "Macunaíma",
+                "papel": "Herói mutável que busca recuperar a muiraquitã."
+            },
+            {
+                "nome": "Ci",
+                "papel": "Mãe do Mato, companheira de Macunaíma e ligada à origem do amuleto."
+            },
+            {
+                "nome": "Venceslau Pietro Pietra",
+                "papel": "Gigante Piaimã, em cujo poder está a muiraquitã."
+            },
+            {
+                "nome": "Maanape e Jiguê",
+                "papel": "Irmãos que acompanham o herói em suas viagens."
+            }
+        ],
+        "temasCentrais": [
+            "Identidade brasileira",
+            "Rapsódia",
+            "Mitos e oralidade",
+            "Choque entre floresta e cidade"
+        ],
+        "dicaProva": "Observe como o texto combina mitos de origens diversas, registros de fala e espaços distantes. Na Carta pras Icamiabas, compare a linguagem rebuscada à oralidade predominante para explicar seu efeito paródico."
     },
     {
         "titulo": "Vidas Secas",
         "autor": "Graciliano Ramos",
         "seculo": "SEC. XX",
         "movimento": "Modernismo",
-        "resumo": "Retrata a luta de uma família de retirantes nordestinos contra a seca, a pobreza e a exploração social, evidenciando as dificuldades da vida no sertão."
+        "resumo": "Retrata a luta de uma família de retirantes nordestinos contra a seca, a pobreza e a exploração social, evidenciando as dificuldades da vida no sertão.",
+        "focoNarrativo": "Terceira pessoa, com focalização alternada e discurso indireto livre.",
+        "personagensPrincipais": [
+            {
+                "nome": "Fabiano",
+                "papel": "Vaqueiro submetido à seca e a relações abusivas de trabalho e poder."
+            },
+            {
+                "nome": "Sinhá Vitória",
+                "papel": "Sonha com uma cama de couro, associada a uma vida mais digna."
+            },
+            {
+                "nome": "Baleia",
+                "papel": "Cadela da família cuja perspectiva ganha destaque em um capítulo."
+            },
+            {
+                "nome": "Filhos de Fabiano e Sinhá Vitória",
+                "papel": "Meninos sem nome próprio que experimentam a escassez e descobrem o mundo."
+            }
+        ],
+        "temasCentrais": [
+            "Seca e migração",
+            "Exclusão social",
+            "Limites da linguagem",
+            "Discurso indireto livre"
+        ],
+        "dicaProva": "Em trechos centrados em Fabiano ou Baleia, localize as marcas de pensamento integradas à fala do narrador. Relacione a linguagem econômica e a estrutura circular à precariedade que acompanha a família nas retiradas."
     },
     {
         "titulo": "Capitães da Areia",
         "autor": "Jorge Amado",
         "seculo": "SEC. XX",
         "movimento": "Modernismo",
-        "resumo": "Conta a história de um grupo de crianças e adolescentes em situação de abandono que vive nas ruas de Salvador, enfrentando desigualdade e exclusão social."
+        "resumo": "Conta a história de um grupo de crianças e adolescentes em situação de abandono que vive nas ruas de Salvador, enfrentando desigualdade e exclusão social.",
+        "focoNarrativo": "Terceira pessoa, com foco alternado e cartas de jornal na abertura.",
+        "personagensPrincipais": [
+            {
+                "nome": "Pedro Bala",
+                "papel": "Lidera o grupo de meninos e se aproxima da luta social."
+            },
+            {
+                "nome": "Dora",
+                "papel": "Integra o grupo, cria vínculos de cuidado e se relaciona com Pedro Bala."
+            },
+            {
+                "nome": "Professor",
+                "papel": "Usa a leitura e o desenho para criar e compartilhar histórias."
+            },
+            {
+                "nome": "Sem-Pernas",
+                "papel": "Explora o próprio papel de infiltrado e vive o conflito entre afeto e sobrevivência."
+            }
+        ],
+        "temasCentrais": [
+            "Infância marginalizada",
+            "Desigualdade",
+            "Violência institucional",
+            "Solidariedade"
+        ],
+        "dicaProva": "Compare a visão das cartas iniciais, que tratam os meninos como ameaça, com a perspectiva que o romance dá ao grupo. A mudança de voz permite discutir como imprensa e instituições constroem a imagem da infância pobre."
     },
     {
         "titulo": "A Hora da Estrela",
         "autor": "Clarice Lispector",
         "seculo": "SEC. XX",
         "movimento": "Modernismo",
-        "resumo": "Conta a história de Macabéa, uma jovem nordestina que vive no Rio de Janeiro e enfrenta a pobreza, a invisibilidade social e a solidão."
+        "resumo": "Conta a história de Macabéa, uma jovem nordestina que vive no Rio de Janeiro e enfrenta a pobreza, a invisibilidade social e a solidão.",
+        "focoNarrativo": "Primeira pessoa do narrador Rodrigo S. M., que relata em terceira pessoa a vida de Macabéa.",
+        "personagensPrincipais": [
+            {
+                "nome": "Macabéa",
+                "papel": "Migrante alagoana e datilógrafa que vive em condições precárias no Rio de Janeiro."
+            },
+            {
+                "nome": "Rodrigo S. M.",
+                "papel": "Narrador que reflete sobre a dificuldade e o poder de contar essa história."
+            },
+            {
+                "nome": "Olímpico de Jesus",
+                "papel": "Namorado de Macabéa que ambiciona ascensão social."
+            },
+            {
+                "nome": "Madame Carlota",
+                "papel": "Cartomante que prevê um futuro promissor para Macabéa."
+            }
+        ],
+        "temasCentrais": [
+            "Invisibilidade social",
+            "Migração",
+            "Metalinguagem",
+            "Representação da pobreza"
+        ],
+        "dicaProva": "Em passagens nas quais Rodrigo interrompe a história, observe como o ato de narrar vira tema. A relação desigual entre narrador e protagonista permite discutir quem tem voz e como a literatura representa uma vida socialmente invisibilizada."
     }
 ]

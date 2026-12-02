@@ -1,13 +1,27 @@
 import 'package:flutter/material.dart';
-import '../../../core/services/book_cover_service.dart';
 import '../../../core/theme/colors.dart';
 import '../../../data/repositories/catalogo_repository.dart';
+import '../../../domain/models/movimento_literario.dart';
 import '../../../domain/models/obra.dart';
 
+import '../../../data/repositories/progresso_repository.dart';
+import '../../widgets/salvar_progresso.dart';
+
 class ObrasPage extends StatefulWidget {
-  const ObrasPage({super.key, required this.catalogo});
+  const ObrasPage({
+    super.key,
+    required this.catalogo,
+    required this.progresso,
+    required this.alterarFiltroSalvas,
+    this.movimentoInicial,
+    this.somenteSalvas = false,
+  });
 
   final CatalogoRepository catalogo;
+  final ProgressoRepository progresso;
+  final bool somenteSalvas;
+  final ValueChanged<bool> alterarFiltroSalvas;
+  final MovimentoLiterario? movimentoInicial;
 
   @override
   State<ObrasPage> createState() => _ObrasPageState();
@@ -15,23 +29,27 @@ class ObrasPage extends StatefulWidget {
 
 class _ObrasPageState extends State<ObrasPage> {
   List<Obra> _todasObras = [];
-  String _movimentoSelecionado = 'Todos';
+  late String _movimentoSelecionado = widget.movimentoInicial?.nome ?? 'Todos';
   bool _isLoading = true;
   bool _erroCatalogo = false;
   String _busca = '';
-  final Map<Obra, Future<String?>> _capas = {};
 
   final List<String> _movimentosFiltro = const [
     'Todos',
-    'Quinhentismo',
+    'Trovadorismo',
     'Humanismo',
+    'Quinhentismo',
+    'Classicismo',
     'Barroco',
     'Arcadismo',
     'Romantismo',
     'Naturalismo',
     'Realismo',
+    'Parnasianismo',
+    'Simbolismo',
     'Pré-Modernismo',
     'Modernismo',
+    'Contemporâneo',
   ];
 
   @override
@@ -46,7 +64,7 @@ class _ObrasPageState extends State<ObrasPage> {
       if (!mounted) return;
       setState(() {
         _todasObras = obras;
-        _capas.clear();
+
         _erroCatalogo = false;
         _isLoading = false;
       });
@@ -70,22 +88,55 @@ class _ObrasPageState extends State<ObrasPage> {
 
   List<Obra> get _obrasFiltradas {
     final busca = _normalizar(_busca);
+    final salvas = widget.somenteSalvas ? widget.progresso.salvas : null;
     return _todasObras.where((obra) {
       final movimentoCorresponde =
           _movimentoSelecionado == 'Todos' ||
-          _normalizar(obra.movimento) == _normalizar(_movimentoSelecionado);
-      return movimentoCorresponde &&
+          obra.movimentoId ==
+              (_movimentoSelecionado == widget.movimentoInicial?.nome
+                  ? widget.movimentoInicial!.id
+                  : MovimentoLiterario.idDoNome(_movimentoSelecionado));
+      return (salvas == null || salvas.contains(obra.id)) &&
+          movimentoCorresponde &&
           (_normalizar(obra.titulo).contains(busca) ||
               _normalizar(obra.autor).contains(busca));
     }).toList();
   }
 
   void _abrirObra(Obra obra) {
+    final progresso = widget.progresso;
+    salvarProgresso(
+      context,
+      () => progresso.registrar(TipoEstudo.obra, obra.id, obra.titulo),
+    );
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (context) => Scaffold(
           backgroundColor: AppColors.background,
-          appBar: AppBar(title: const Text('Ficha da obra')),
+          appBar: AppBar(
+            title: const Text('Ficha da obra'),
+            actions: [
+              ListenableBuilder(
+                listenable: progresso,
+                builder: (context, _) {
+                  final salva = progresso.salvas.contains(obra.id);
+                  return Tooltip(
+                    message: salva ? 'Remover dos salvos' : 'Salvar obra',
+                    child: TextButton.icon(
+                      icon: Icon(
+                        salva ? Icons.bookmark : Icons.bookmark_border,
+                      ),
+                      label: Text(salva ? 'Salva' : 'Salvar'),
+                      onPressed: () => salvarProgresso(
+                        context,
+                        () => progresso.alternarSalva(obra.id),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ],
+          ),
           body: ListView(
             padding: const EdgeInsets.all(20),
             children: [
@@ -120,6 +171,55 @@ class _ObrasPageState extends State<ObrasPage> {
                   height: 1.5,
                 ),
               ),
+              if (obra.focoNarrativo.isNotEmpty)
+                _FichaCard(
+                  titulo: 'Foco narrativo',
+                  conteudo: Text(obra.focoNarrativo),
+                ),
+              if (obra.personagensPrincipais.isNotEmpty)
+                _FichaCard(
+                  titulo: 'Personagens e figuras principais',
+                  conteudo: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      for (final personagem in obra.personagensPrincipais)
+                        Padding(
+                          padding: const EdgeInsets.only(bottom: 8),
+                          child: Text.rich(
+                            TextSpan(
+                              children: [
+                                TextSpan(
+                                  text: personagem.nome,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                                if (personagem.papel.isNotEmpty)
+                                  TextSpan(text: ' · ${personagem.papel}'),
+                              ],
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              if (obra.temasCentrais.isNotEmpty)
+                _FichaCard(
+                  titulo: 'Temas centrais',
+                  conteudo: Wrap(
+                    spacing: 8,
+                    runSpacing: 4,
+                    children: [
+                      for (final tema in obra.temasCentrais)
+                        Chip(label: Text(tema)),
+                    ],
+                  ),
+                ),
+              if (obra.dicaProva.isNotEmpty)
+                _FichaCard(
+                  titulo: 'Dica de prova',
+                  conteudo: Text(obra.dicaProva),
+                ),
             ],
           ),
         ),
@@ -142,9 +242,9 @@ class _ObrasPageState extends State<ObrasPage> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  const Text(
-                    'Obras Literárias',
-                    style: TextStyle(
+                  Text(
+                    widget.somenteSalvas ? 'Obras Salvas' : 'Obras Literárias',
+                    style: const TextStyle(
                       color: AppColors.textPrimary,
                       fontSize: 22,
                       fontWeight: FontWeight.bold,
@@ -173,7 +273,6 @@ class _ObrasPageState extends State<ObrasPage> {
                     Icons.search,
                     color: AppColors.textSecondary,
                   ),
-                  border: OutlineInputBorder(),
                 ),
               ),
               const SizedBox(height: 8),
@@ -182,39 +281,63 @@ class _ObrasPageState extends State<ObrasPage> {
                 child: Wrap(
                   spacing: 8.0,
                   runSpacing: 8.0,
-                  children: _movimentosFiltro.map((movimento) {
-                    final bool isSelected = _movimentoSelecionado == movimento;
-                    return ChoiceChip(
-                      label: Text(
-                        movimento,
-                        style: TextStyle(
-                          color: isSelected
-                              ? Colors.white
-                              : AppColors.textSecondary,
-                          fontSize: 12,
-                          fontWeight: isSelected
-                              ? FontWeight.bold
-                              : FontWeight.normal,
-                        ),
+                  children: [
+                    FilterChip(
+                      label: const Text('Salvas'),
+                      labelStyle: TextStyle(
+                        color: widget.somenteSalvas
+                            ? AppColors.primary
+                            : AppColors.textSecondary,
+                        fontSize: 12,
                       ),
-                      selected: isSelected,
+                      selected: widget.somenteSalvas,
                       selectedColor: AppColors.accent,
                       backgroundColor: AppColors.secondary,
                       showCheckmark: false,
                       materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
                       visualDensity: VisualDensity.compact,
                       side: BorderSide(
-                        color: isSelected ? AppColors.accent : Colors.white12,
+                        color: widget.somenteSalvas
+                            ? AppColors.accent
+                            : Colors.white12,
                       ),
-                      onSelected: (selected) {
-                        if (selected) {
-                          setState(() {
-                            _movimentoSelecionado = movimento;
-                          });
-                        }
-                      },
-                    );
-                  }).toList(),
+                      onSelected: widget.alterarFiltroSalvas,
+                    ),
+                    ..._movimentosFiltro.map((movimento) {
+                      final bool isSelected =
+                          _movimentoSelecionado == movimento;
+                      return ChoiceChip(
+                        label: Text(
+                          movimento,
+                          style: TextStyle(
+                            color: isSelected
+                                ? AppColors.primary
+                                : AppColors.textSecondary,
+                            fontSize: 12,
+                            fontWeight: isSelected
+                                ? FontWeight.bold
+                                : FontWeight.normal,
+                          ),
+                        ),
+                        selected: isSelected,
+                        selectedColor: AppColors.accent,
+                        backgroundColor: AppColors.secondary,
+                        showCheckmark: false,
+                        materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        visualDensity: VisualDensity.compact,
+                        side: BorderSide(
+                          color: isSelected ? AppColors.accent : Colors.white12,
+                        ),
+                        onSelected: (selected) {
+                          if (selected) {
+                            setState(() {
+                              _movimentoSelecionado = movimento;
+                            });
+                          }
+                        },
+                      );
+                    }),
+                  ],
                 ),
               ),
 
@@ -274,53 +397,7 @@ class _ObrasPageState extends State<ObrasPage> {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          FutureBuilder<String?>(
-            future: _capas.putIfAbsent(
-              obra,
-              () => BookCoverService.fetchCoverUrl(obra.titulo, obra.autor),
-            ),
-            builder: (context, snapshot) {
-              if (snapshot.connectionState == ConnectionState.waiting) {
-                return Container(
-                  width: 70,
-                  height: 105,
-                  decoration: BoxDecoration(
-                    color: Colors.white10,
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: const Center(
-                    child: SizedBox(
-                      width: 20,
-                      height: 20,
-                      child: CircularProgressIndicator(
-                        color: AppColors.accent,
-                        strokeWidth: 2,
-                      ),
-                    ),
-                  ),
-                );
-              }
-
-              if (snapshot.hasData &&
-                  snapshot.data != null &&
-                  snapshot.data!.isNotEmpty) {
-                return ClipRRect(
-                  borderRadius: BorderRadius.circular(8),
-                  child: Image.network(
-                    snapshot.data!,
-                    width: 70,
-                    height: 105,
-                    fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) {
-                      return _buildCoverPlaceholder();
-                    },
-                  ),
-                );
-              }
-
-              return _buildCoverPlaceholder();
-            },
-          ),
+          _buildCoverPlaceholder(),
           const SizedBox(width: 14),
           Expanded(
             child: Column(
@@ -435,6 +512,35 @@ class _ObrasPageState extends State<ObrasPage> {
       ),
       child: const Center(
         child: Icon(Icons.menu_book, color: AppColors.textSecondary, size: 28),
+      ),
+    );
+  }
+}
+
+class _FichaCard extends StatelessWidget {
+  const _FichaCard({required this.titulo, required this.conteudo});
+
+  final String titulo;
+  final Widget conteudo;
+
+  @override
+  Widget build(BuildContext context) {
+    final textos = Theme.of(context).textTheme;
+    return Card(
+      margin: const EdgeInsets.only(top: 16),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(titulo, style: textos.titleMedium),
+            const SizedBox(height: 8),
+            DefaultTextStyle(
+              style: textos.bodyLarge!.copyWith(height: 1.5),
+              child: conteudo,
+            ),
+          ],
+        ),
       ),
     );
   }

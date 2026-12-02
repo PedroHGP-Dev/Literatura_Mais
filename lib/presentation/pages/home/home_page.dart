@@ -1,16 +1,22 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import '../../../core/theme/colors.dart';
 import '../../../data/repositories/catalogo_repository.dart';
+import '../../../data/repositories/progresso_repository.dart';
 import '../perfil/perfil_page.dart';
-import '../tabs/inicio_page.dart';
+import '../../../data/repositories/questoes_repository.dart';
+import '../../../domain/models/movimento_literario.dart';
+import '../../../features/linha_do_tempo/inicio_page.dart';
+import '../../../features/questoes/questoes_page.dart';
 import '../tabs/obras_page.dart';
 import '../tabs/estatisticas_page.dart';
-import '../tabs/questoes_page.dart';
 
 class HomePage extends StatefulWidget {
-  const HomePage({super.key, required this.catalogo});
+  const HomePage({super.key, required this.catalogo, required this.questoes});
 
   final CatalogoRepository catalogo;
+  final QuestoesRepository questoes;
 
   @override
   State<HomePage> createState() => _HomePageState();
@@ -18,24 +24,89 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   int _currentIndex = 0;
+  MovimentoLiterario? _movimentoAcervo;
+  late final _movimentos = widget.catalogo.listarMovimentos();
+  late final _questoes = widget.questoes.listarQuestoes();
+  late final _obrasLinhaDoTempo = widget.catalogo.listarObras();
+  late final _dadosProgresso = (_obrasLinhaDoTempo, _questoes).wait;
+  final _progresso = ProgressoRepository();
+  late Future<void> _carregamento = _progresso.carregar();
+  bool _somenteSalvas = false;
+
+  @override
+  void dispose() {
+    _progresso.dispose();
+    super.dispose();
+  }
+
+  void _abrirAcervo(MovimentoLiterario movimento) {
+    setState(() {
+      _movimentoAcervo = movimento;
+      _somenteSalvas = false;
+      _currentIndex = 1;
+    });
+  }
 
   void _abrirPerfil() {
-    Navigator.of(context)
-        .push(MaterialPageRoute(builder: (context) => const PerfilPage()))
-        .then((_) {
-          setState(() {});
-        });
+    Navigator.of(context).push(
+      MaterialPageRoute(builder: (_) => PerfilPage(progresso: _progresso)),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
-    final primeiroNome = PerfilPage.nome.trim().split(' ').first;
-    final telas = [
-      const InicioPage(),
-      ObrasPage(catalogo: widget.catalogo),
-      const EstatisticasPage(),
-      const QuestoesPage(),
-    ];
+    return FutureBuilder<void>(
+      future: _carregamento,
+      builder: (context, snapshot) {
+        if (snapshot.hasError) {
+          return Scaffold(
+            body: Center(
+              child: FilledButton(
+                onPressed: () =>
+                    setState(() => _carregamento = _progresso.carregar()),
+                child: const Text(
+                  'Falha ao carregar o progresso. Tentar novamente',
+                ),
+              ),
+            ),
+          );
+        }
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const Scaffold(
+            body: Center(child: CircularProgressIndicator()),
+          );
+        }
+        return ListenableBuilder(listenable: _progresso, builder: _buildHome);
+      },
+    );
+  }
+
+  Widget _buildHome(BuildContext context, Widget? child) {
+    final primeiroNome = _progresso.nome.split(' ').first;
+    final tela = switch (_currentIndex) {
+      0 => InicioPage(
+        movimentos: _movimentos,
+        obras: _obrasLinhaDoTempo,
+        dadosProgresso: _dadosProgresso,
+        abrirAcervo: _abrirAcervo,
+        progresso: _progresso,
+      ),
+      1 => ObrasPage(
+        catalogo: widget.catalogo,
+        key: ValueKey(_movimentoAcervo?.id),
+        movimentoInicial: _movimentoAcervo,
+        somenteSalvas: _somenteSalvas,
+        alterarFiltroSalvas: (selecionado) =>
+            setState(() => _somenteSalvas = selecionado),
+        progresso: _progresso,
+      ),
+      2 => EstatisticasPage(progresso: _progresso, movimentos: _movimentos),
+      _ => QuestoesPage(
+        movimentos: _movimentos,
+        questoes: _questoes,
+        progresso: _progresso,
+      ),
+    };
 
     return Scaffold(
       backgroundColor: AppColors.colorScaffold,
@@ -43,7 +114,9 @@ class _HomePageState extends State<HomePage> {
         backgroundColor: AppColors.colorAppBar,
         elevation: 0,
         title: Text(
-          'Vamos estudar, $primeiroNome?',
+          primeiroNome.isEmpty
+              ? 'Vamos estudar?'
+              : 'Vamos estudar, $primeiroNome?',
           style: const TextStyle(
             color: AppColors.textPrimary,
             fontSize: 18,
@@ -69,9 +142,12 @@ class _HomePageState extends State<HomePage> {
                 ),
                 child: CircleAvatar(
                   radius: 18,
-                  backgroundImage: PerfilPage.imagemBytes != null
-                      ? MemoryImage(PerfilPage.imagemBytes!) as ImageProvider
-                      : const AssetImage('assets/images/rodolfo.png'),
+                  backgroundImage: _progresso.foto == null
+                      ? null
+                      : MemoryImage(_progresso.foto!),
+                  child: _progresso.foto == null
+                      ? const Icon(Icons.person)
+                      : null,
                 ),
               ),
             ),
@@ -79,7 +155,7 @@ class _HomePageState extends State<HomePage> {
         ],
       ),
       drawer: _buildMenuDrawer(context),
-      body: telas[_currentIndex],
+      body: tela,
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: AppColors.primary,
         currentIndex: _currentIndex,
@@ -91,6 +167,10 @@ class _HomePageState extends State<HomePage> {
         selectedLabelStyle: const TextStyle(fontWeight: FontWeight.bold),
         onTap: (index) {
           setState(() {
+            if (index != _currentIndex || _somenteSalvas) {
+              _movimentoAcervo = null;
+            }
+            _somenteSalvas = false;
             _currentIndex = index;
           });
         },
@@ -121,6 +201,7 @@ class _HomePageState extends State<HomePage> {
               child: Row(
                 children: [
                   IconButton(
+                    tooltip: 'Fechar menu',
                     icon: const Icon(Icons.menu, color: AppColors.textPrimary),
                     onPressed: () => Navigator.of(context).pop(),
                   ),
@@ -152,11 +233,17 @@ class _HomePageState extends State<HomePage> {
                       _abrirPerfil();
                     },
                   ),
-                  _buildMenuItem('Notificações', onTap: () {}),
-                  _buildMenuItem('Obras Salvas', onTap: () {}),
-                  _buildMenuItem('Configurações', onTap: () {}),
-                  _buildMenuItem('Ajuda & Suporte', onTap: () {}),
-                  _buildMenuItem('Sair da Conta', onTap: () {}),
+                  _buildMenuItem(
+                    'Obras Salvas',
+                    onTap: () {
+                      Navigator.of(context).pop();
+                      setState(() {
+                        _movimentoAcervo = null;
+                        _somenteSalvas = true;
+                        _currentIndex = 1;
+                      });
+                    },
+                  ),
                 ],
               ),
             ),
@@ -167,7 +254,7 @@ class _HomePageState extends State<HomePage> {
                 height: 100,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: Colors.white, width: 3.0),
+                  border: Border.all(color: AppColors.purpleLight, width: 2),
                 ),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(17),
